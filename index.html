@@ -11,20 +11,19 @@
     fetch(a[1], { method: 'HEAD' }).then(function (r) { if (!r.ok) return; var l = document.createElement('link'); l.rel = a[0]; l.href = a[1]; if (a[2]) l.type = a[2]; document.head.appendChild(l) }).catch(function () {}) }) })()
 </script>
     <style id="tokens">
-/* tokens.css – design tokens: variables + themes */
-:root{--cyan:#00d4ff;--blue:#0099cc;--emerald:#10b981}
+:root{--cyan:#00d4ff}
 :root{--bg:#070c16;--card:#0b1220;--line:#18233a}
 html.light{--bg:#f4f9ff;--card:#fff;--line:#d6e6f8;--mut:#5b7391}
-:root{--c1:#22d3ee;--c2:#8b5cf6;--c3:#ec4899;--grad:linear-gradient(135deg,#22d3ee,#8b5cf6 55%,#ec4899);--glass:rgba(14,16,36,.55);--edge:rgba(255,255,255,.09)}
-:root{--g1:139 92 246;--g2:34 211 238;--g3:236 72 153;--on:#fff;--tbg:#05060f;--lbg:#eef2ff}
-html[data-theme=aurora]{--c1:#34d399;--c2:#22d3ee;--c3:#3b82f6;--grad:linear-gradient(135deg,#10b981,#06b6d4 55%,#3b82f6);--g1:52 211 153;--g2:34 211 238;--g3:59 130 246;--tbg:#04100f;--lbg:#ecfdf5;--on:#fff}
-html[data-theme=sunset]{--c1:#fb923c;--c2:#f43f5e;--c3:#a855f7;--grad:linear-gradient(135deg,#f97316,#f43f5e 55%,#a855f7);--g1:251 146 60;--g2:244 63 94;--g3:168 85 247;--tbg:#130708;--lbg:#fff1ee;--on:#fff}
-html[data-theme=ocean]{--c1:#38bdf8;--c2:#2563eb;--c3:#6366f1;--grad:linear-gradient(135deg,#0ea5e9,#2563eb 55%,#6366f1);--g1:56 189 248;--g2:37 99 235;--g3:99 102 241;--tbg:#040b18;--lbg:#eff6ff;--on:#fff}
-html[data-theme=matrix]{--c1:#4ade80;--c2:#a3e635;--c3:#10b981;--grad:linear-gradient(135deg,#22c55e,#10b981 55%,#84cc16);--g1:74 222 128;--g2:163 230 53;--g3:16 185 129;--tbg:#020a04;--lbg:#f0fdf4;--on:#02150a}
-html[data-theme=royal]{--c1:#fbbf24;--c2:#c026d3;--c3:#7c3aed;--grad:linear-gradient(135deg,#7c3aed,#c026d3 55%,#f59e0b);--g1:192 38 211;--g2:251 191 36;--g3:124 58 237;--tbg:#0b0614;--lbg:#faf5ff;--on:#fff}
-html[data-theme=mono]{--c1:#cbd5e1;--c2:#94a3b8;--c3:#64748b;--grad:linear-gradient(135deg,#cbd5e1,#94a3b8 55%,#64748b);--g1:148 163 184;--g2:203 213 225;--g3:100 116 139;--tbg:#0a0b0d;--lbg:#f1f5f9;--on:#0b1220}
+:root{--c1:#22d3ee;--grad:linear-gradient(135deg,#22d3ee,#8b5cf6 55%,#ec4899);--glass:rgba(14,16,36,.55);--edge:rgba(255,255,255,.09)}
+:root{--g1:139 92 246;--g2:34 211 238;--g3:236 72 153;--on:#fff;--lbg:#eef2ff}
+html[data-theme=aurora]{--c1:#34d399;--grad:linear-gradient(135deg,#10b981,#06b6d4 55%,#3b82f6);--g1:52 211 153;--g2:34 211 238;--g3:59 130 246;--lbg:#ecfdf5;--on:#fff}
+html[data-theme=sunset]{--c1:#fb923c;--grad:linear-gradient(135deg,#f97316,#f43f5e 55%,#a855f7);--g1:251 146 60;--g2:244 63 94;--g3:168 85 247;--lbg:#fff1ee;--on:#fff}
+html[data-theme=ocean]{--c1:#38bdf8;--grad:linear-gradient(135deg,#0ea5e9,#2563eb 55%,#6366f1);--g1:56 189 248;--g2:37 99 235;--g3:99 102 241;--lbg:#eff6ff;--on:#fff}
+html[data-theme=matrix]{--c1:#4ade80;--grad:linear-gradient(135deg,#22c55e,#10b981 55%,#84cc16);--g1:74 222 128;--g2:163 230 53;--g3:16 185 129;--lbg:#f0fdf4;--on:#02150a}
+html[data-theme=royal]{--c1:#fbbf24;--grad:linear-gradient(135deg,#7c3aed,#c026d3 55%,#f59e0b);--g1:192 38 211;--g2:251 191 36;--g3:124 58 237;--lbg:#faf5ff;--on:#fff}
+html[data-theme=mono]{--c1:#cbd5e1;--grad:linear-gradient(135deg,#cbd5e1,#94a3b8 55%,#64748b);--g1:148 163 184;--g2:203 213 225;--g3:100 116 139;--lbg:#f1f5f9;--on:#0b1220}
 :root{--green:#35c98a;--amber:#f4b74f;--red:#f07171;--shadow:0 12px 32px rgba(0,0,0,.22)}
-:root,[data-theme="night"]{--bg:#0b1220;--surface:#111c2e;--card:#172438;--line:#2c405b;--txt:#edf3fb;--muted:#9aabc0;--accent:#55c2ef;--accent2:#2e9fca;--on-accent:#082033;--glow:#1c3853;--hero1:#17334d;--hero2:#16273c;--htxt:#edf3fb}
+:root, [data-theme="night"]{--bg:#0b1220;--surface:#111c2e;--card:#172438;--line:#2c405b;--txt:#edf3fb;--muted:#9aabc0;--accent:#55c2ef;--accent2:#2e9fca;--on-accent:#082033;--glow:#1c3853;--hero1:#17334d;--hero2:#16273c;--htxt:#edf3fb}
 [data-theme="forest"]{--bg:#0b1510;--surface:#12211a;--card:#182a21;--line:#2a4638;--txt:#e9f5ee;--muted:#9bb5a5;--accent:#4ade80;--accent2:#22a55a;--on-accent:#052e16;--glow:#1a3a2a;--hero1:#14452d;--hero2:#12281d;--htxt:#e9f5ee}
 [data-theme="dusk"]{--bg:#130f24;--surface:#1c1634;--card:#251d44;--line:#3d3366;--txt:#f1ecff;--muted:#b0a6d1;--accent:#b79cff;--accent2:#8b6cf0;--on-accent:#1e1245;--glow:#3a2570;--hero1:#3b2a73;--hero2:#21183f;--htxt:#f1ecff}
 [data-theme="graphite"]{--bg:#000;--surface:#0e0e10;--card:#17171a;--line:#2e2e33;--txt:#f4f4f5;--muted:#a1a1aa;--accent:#fbbf24;--accent2:#d99a0b;--on-accent:#1c1303;--glow:#2a2108;--hero1:#2b2108;--hero2:#121212;--htxt:#f4f4f5}
@@ -35,9 +34,7 @@ html[data-theme=mono]{--c1:#cbd5e1;--c2:#94a3b8;--c3:#64748b;--grad:linear-gradi
 [data-theme="watch"]{--bg:#000;--surface:#1c1c1e;--card:#1c1c1e;--line:#2c2c2e;--txt:#fff;--muted:#8e8e93;--accent:#32d74b;--accent2:#1fb83a;--on-accent:#00170a;--glow:#050505;--hero1:#1c1c1e;--hero2:#1c1c1e;--htxt:#fff;--shadow:none}
 </style>
 <style id="components">
-/* components.css – buttons, cards, forms, bubbles, chips */
 @keyframes pulse-dot{0%,80%,100% { opacity:.2; transform:scale(.8); } 40% { opacity:1; transform:scale(1); }}
-@keyframes slideIn{from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); }}
 @keyframes recordPulse{0%,100% { box-shadow:0 0 0 0 rgba(239,68,68,.4); } 50% { box-shadow:0 0 0 12px rgba(239,68,68,0); }}
 @keyframes aurora{to{transform:translate3d(-3%,2.5%,0) scale(1.08)}}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
@@ -52,45 +49,42 @@ html[data-theme=mono]{--c1:#cbd5e1;--c2:#94a3b8;--c3:#64748b;--grad:linear-gradi
 @keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes spGlow{0%{opacity:.35}60%,100%{opacity:1}}
 @keyframes spOut{to{opacity:0;visibility:hidden}}
-*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x:;--tw-pan-y:;--tw-pinch-zoom:;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position:;--tw-gradient-via-position:;--tw-gradient-to-position:;--tw-ordinal:;--tw-slashed-zero:;--tw-numeric-figure:;--tw-numeric-spacing:;--tw-numeric-fraction:;--tw-ring-inset:;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur:;--tw-brightness:;--tw-contrast:;--tw-grayscale:;--tw-hue-rotate:;--tw-invert:;--tw-saturate:;--tw-sepia:;--tw-drop-shadow:;--tw-backdrop-blur:;--tw-backdrop-brightness:;--tw-backdrop-contrast:;--tw-backdrop-grayscale:;--tw-backdrop-hue-rotate:;--tw-backdrop-invert:;--tw-backdrop-opacity:;--tw-backdrop-saturate:;--tw-backdrop-sepia:;--tw-contain-size:;--tw-contain-layout:;--tw-contain-paint:;--tw-contain-style:}
-::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x:;--tw-pan-y:;--tw-pinch-zoom:;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position:;--tw-gradient-via-position:;--tw-gradient-to-position:;--tw-ordinal:;--tw-slashed-zero:;--tw-numeric-figure:;--tw-numeric-spacing:;--tw-numeric-fraction:;--tw-ring-inset:;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur:;--tw-brightness:;--tw-contrast:;--tw-grayscale:;--tw-hue-rotate:;--tw-invert:;--tw-saturate:;--tw-sepia:;--tw-drop-shadow:;--tw-backdrop-blur:;--tw-backdrop-brightness:;--tw-backdrop-contrast:;--tw-backdrop-grayscale:;--tw-backdrop-hue-rotate:;--tw-backdrop-invert:;--tw-backdrop-opacity:;--tw-backdrop-saturate:;--tw-backdrop-sepia:;--tw-contain-size:;--tw-contain-layout:;--tw-contain-paint:;--tw-contain-style:}
-*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}
-:after,:before{--tw-content:""}
-:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}
+*, :after, :before{box-sizing:border-box;border:0 solid #e5e7eb}
+:host, html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}
 hr{height:0;color:inherit;border-top-width:1px}
 abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}
-h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
+h1, h2, h3, h4, h5, h6{font-size:inherit;font-weight:inherit}
 a{color:inherit;text-decoration:inherit}
-b,strong{font-weight:bolder}
-code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}
+b, strong{font-weight:bolder}
+code, kbd, pre, samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}
 small{font-size:80%}
-sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}
+sub, sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}
 sub{bottom:-.25em}
 sup{top:-.5em}
 table{text-indent:0;border-color:inherit;border-collapse:collapse}
-button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}
-button,select{text-transform:none}
-button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}
+button, input, optgroup, select, textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}
+button, select{text-transform:none}
+button, input:where([type=button]), input:where([type=reset]), input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}
 :-moz-focusring{outline:auto}
 :-moz-ui-invalid{box-shadow:none}
 progress{vertical-align:baseline}
-::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button{height:auto}
 [type=search]{-webkit-appearance:textfield;outline-offset:-2px}
 ::-webkit-search-decoration{-webkit-appearance:none}
 ::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}
 summary{display:list-item}
-blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}
+blockquote, dd, dl, figure, h1, h2, h3, h4, h5, h6, hr, p, pre{margin:0}
 fieldset{margin:0}
-fieldset,legend{padding:0}
-menu,ol,ul{list-style:none;margin:0;padding:0}
+fieldset, legend{padding:0}
+menu, ol, ul{list-style:none;margin:0;padding:0}
 dialog{padding:0}
 textarea{resize:vertical}
-input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}
-input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}
-[role=button],button{cursor:pointer}
+input::-moz-placeholder, textarea::-moz-placeholder{opacity:1;color:#9ca3af}
+input::placeholder, textarea::placeholder{opacity:1;color:#9ca3af}
+[role=button], button{cursor:pointer}
 :disabled{cursor:default}
-audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}
-img,video{max-width:100%;height:auto}
+audio, canvas, embed, iframe, img, object, svg, video{display:block;vertical-align:middle}
+img, video{max-width:100%;height:auto}
 [hidden]:where(:not([hidden=until-found])){display:none}
 .fixed{position:fixed}
 .inset-0{inset:0}
@@ -107,7 +101,7 @@ img,video{max-width:100%;height:auto}
 .mt-4{margin-top:1rem}
 .mt-5{margin-top:1.25rem}
 .line-clamp-1{-webkit-line-clamp:1}
-.line-clamp-1,.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical}
+.line-clamp-1, .line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical}
 .line-clamp-2{-webkit-line-clamp:2}
 .flex{display:flex}
 .grid{display:grid}
@@ -228,7 +222,6 @@ html.light .clarify{background:#e3f0fd;color:#1976d2}
 @media (max-width:768px){
   #app{height:100dvh}
   #sidebar{display:none;width:100%!important;position:fixed;left:0;right:0;top:0;bottom:calc(56px + env(safe-area-inset-bottom));z-index:40;border:none}
-  body.side-open #sidebar{display:flex}
   #main-area{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
   .hdr-text, #kb-badge, #status-badge{display:none}
   input, textarea, select{font-size:16px!important}
@@ -282,12 +275,12 @@ html.light #shop-dict.on{background:#1976d2;color:#fff;border-color:#1976d2}
 html.light body{color:#0f2742}
 html.light .bg-gray-950, html.light [style*="background:#030712"], html.light [style*="background:#0d1117"], html.light [style*="background:#111827"], html.light .report-section, html.light .chat-bubble-ai{background:#fff!important;color:#0f2742}
 html.light .dot-bg{background-color:#f4f9ff!important;background-image:radial-gradient(#d6e6f8 1px,transparent 1px)}
-html.light [style*="#1f2937"],html.light [style*="#0f172a"],html.light .chat-bubble-ai,html.light .report-section{border-color:#d6e6f8!important}
-html.light [style*="color:#6b7280"],html.light [style*="color:#4b5563"],html.light [style*="color:#374151"],html.light [style*="color:#9ca3af"]{color:#5b7391!important}
-html.light [style*="color:#00d4ff"],html.light .tab-active{color:#1976d2!important}
+html.light [style*="#1f2937"], html.light [style*="#0f172a"], html.light .chat-bubble-ai, html.light .report-section{border-color:#d6e6f8!important}
+html.light [style*="color:#6b7280"], html.light [style*="color:#4b5563"], html.light [style*="color:#374151"], html.light [style*="color:#9ca3af"]{color:#5b7391!important}
+html.light [style*="color:#00d4ff"], html.light .tab-active{color:#1976d2!important}
 html.light .tab-active{border-color:#1976d2}
-html.light .chat-bubble-user,html.light .btn-primary{color:#fff!important}
-html.light input,html.light textarea,html.light select{background:#fff;color:#0f2742;border-color:#d6e6f8}
+html.light .chat-bubble-user, html.light .btn-primary{color:#fff!important}
+html.light input, html.light textarea, html.light select{background:#fff;color:#0f2742;border-color:#d6e6f8}
 html.light #user-input{background:transparent}
 ::-webkit-scrollbar{width:4px}
 ::-webkit-scrollbar-track{background:transparent}
@@ -298,7 +291,7 @@ html.light #user-input{background:transparent}
 body{-webkit-font-smoothing:antialiased}
 .glow{box-shadow:none!important}
 .dot-bg{background-image:none!important;background-color:var(--bg)!important}
-#status-badge,#kb-badge,.hdr-text,.sidebar-section>.flex:last-child{display:none!important}
+#status-badge, #kb-badge, .hdr-text, .sidebar-section>.flex:last-child{display:none!important}
 .sidebar-section{padding:16px 18px;border:none}
 .tab-btn{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-size:11px!important;padding:8px 0!important}
 .t-ic{font-size:17px;line-height:1.2}
@@ -313,11 +306,11 @@ body{-webkit-font-smoothing:antialiased}
 @media (pointer:coarse){
   .msg-del{opacity:.3}
 }
-.knowledge-item,.report-section,.shop-row,.pend,.sugg{background:var(--card)!important;border-color:var(--line)!important;border-radius:14px}
+.knowledge-item, .report-section, .shop-row, .pend, .sugg{background:var(--card)!important;border-color:var(--line)!important;border-radius:14px}
 .knowledge-item:hover{transform:none;box-shadow:none;border-color:#27415f!important}
-input,textarea,select{border-color:var(--line);border-radius:14px}
+input, textarea, select{border-color:var(--line);border-radius:14px}
 :focus-visible{outline:2px solid rgba(34,211,238,.45);outline-offset:1px}
-.btn-ghost,.chip{background:transparent;border-color:var(--line)}
+.btn-ghost, .chip{background:transparent;border-color:var(--line)}
 .icon-btn{border-color:var(--line)}
 #voice-diag{display:none}
 #panel-5{gap:14px}
@@ -332,7 +325,7 @@ html.light .knowledge-item:hover{border-color:#90b8e8!important}
 body::before{content:'';position:fixed;inset:-10%;z-index:-1;pointer-events:none;animation:aurora 16s ease-in-out infinite alternate}
 .msg-appear{animation:pop .38s cubic-bezier(.2,.9,.3,1.15) both}
 #sidebar{-webkit-backdrop-filter:blur(20px)}
-#main-area>div:first-child,#main-area>div:last-child{-webkit-backdrop-filter:blur(16px)}
+#main-area>div:first-child, #main-area>div:last-child{-webkit-backdrop-filter:blur(16px)}
 .tabbar{padding:6px 8px;border:none!important;gap:2px}
 .tab-btn{margin:2px;border-radius:14px;transition:all .25s}
 .tab-btn:hover{background:rgba(255,255,255,.06)}
@@ -345,37 +338,37 @@ body::before{content:'';position:fixed;inset:-10%;z-index:-1;pointer-events:none
 .btn-primary{background:var(--grad)!important;color:#fff!important;box-shadow:0 6px 22px rgba(139,92,246,.45)}
 .btn-primary::after{content:'';position:absolute;top:0;left:-130%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .7s}
 .btn-primary:hover::after{left:150%}
-.btn-ghost,.chip,.clarify{background:rgba(255,255,255,.05)!important;border:1px solid var(--edge)!important;backdrop-filter:blur(8px);transition:all .2s}
+.btn-ghost, .chip, .clarify{background:rgba(255,255,255,.05)!important;border:1px solid var(--edge)!important;backdrop-filter:blur(8px);transition:all .2s}
 .icon-btn{background:rgba(255,255,255,.05)!important;border:1px solid var(--edge)!important;backdrop-filter:blur(8px);transition:all .2s}
-.btn-ghost:hover,.chip:hover,.clarify:hover{border-color:var(--c1)!important;color:#fff!important;transform:translateY(-1px)}
+.btn-ghost:hover, .chip:hover, .clarify:hover{border-color:var(--c1)!important;color:#fff!important;transform:translateY(-1px)}
 .icon-btn:hover{border-color:var(--c1)!important;color:#fff!important;transform:translateY(-1px)}
 .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.38);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
-.knowledge-item,.report-section,.shop-row,.pend,.sugg,.grp{border:1px solid var(--edge)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .2s,border-color .2s,box-shadow .2s}
-.knowledge-item:hover,.report-section:hover,.grp:hover{transform:translateY(-2px)}
+.knowledge-item, .report-section, .shop-row, .pend, .sugg, .grp{border:1px solid var(--edge)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .2s,border-color .2s,box-shadow .2s}
+.knowledge-item:hover, .report-section:hover, .grp:hover{transform:translateY(-2px)}
 .shop-row:hover{border-color:rgba(34,211,238,.5)!important}
 .grp>summary::after{color:var(--c1)}
-input:not([type=range]):focus,textarea:focus,select:focus{border-color:var(--c1)!important;box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+input:not([type=range]):focus, textarea:focus, select:focus{border-color:var(--c1)!important;box-shadow:0 0 0 3px rgba(34,211,238,.18)}
 #shop-mic:not(.recording){animation:breathe 3s ease-in-out infinite}
 #shop-mic.recording{background:linear-gradient(135deg,#ef4444,#ec4899)!important}
 html.light body::before{opacity:.4}
 html.light #sidebar, html.light #main-area>div:first-child, html.light #main-area>div:last-child{background:rgba(255,255,255,.65)!important}
-html.light .knowledge-item,html.light .report-section,html.light .shop-row,html.light .pend,html.light .sugg,html.light .grp,html.light .chat-bubble-ai{background:rgba(255,255,255,.78)!important;border-color:rgba(99,102,241,.25)!important}
-html.light input:not([type=range]):not([type=radio]):not([type=file]):not(#user-input),html.light textarea,html.light select{background:#fff!important}
-html.light .chat-bubble-user,html.light .btn-primary{background:linear-gradient(135deg,#0891b2,#7c3aed)!important}
+html.light .knowledge-item, html.light .report-section, html.light .shop-row, html.light .pend, html.light .sugg, html.light .grp, html.light .chat-bubble-ai{background:rgba(255,255,255,.78)!important;border-color:rgba(99,102,241,.25)!important}
+html.light input:not([type=range]):not([type=radio]):not([type=file]):not(#user-input), html.light textarea, html.light select{background:#fff!important}
+html.light .chat-bubble-user, html.light .btn-primary{background:linear-gradient(135deg,#0891b2,#7c3aed)!important}
 html.light body{background:var(--lbg)!important}
 body::before{background:radial-gradient(600px 420px at 15% 10%,rgb(var(--g1)/.32),transparent 62%),radial-gradient(520px 420px at 88% 18%,rgb(var(--g2)/.24),transparent 62%),radial-gradient(640px 520px at 50% 105%,rgb(var(--g3)/.2),transparent 62%)}
-.chat-bubble-user,html.light .chat-bubble-user{background:var(--grad)!important;color:var(--on)!important;box-shadow:0 8px 28px -8px rgb(var(--g1)/.7)}
+.chat-bubble-user, html.light .chat-bubble-user{background:var(--grad)!important;color:var(--on)!important;box-shadow:0 8px 28px -8px rgb(var(--g1)/.7)}
 .chat-bubble-ai{border-color:rgb(var(--g1)/.35)!important;box-shadow:0 0 26px rgb(var(--g1)/.12)}
-.chip.on,#shop-aisle.on,#shop-dict.on{box-shadow:0 2px 10px rgb(var(--g1)/.45)}
+.chip.on, #shop-aisle.on, #shop-dict.on{box-shadow:0 2px 10px rgb(var(--g1)/.45)}
 .icon-btn.on{box-shadow:0 2px 10px rgb(var(--g1)/.45)}
-.knowledge-item,.report-section,.shop-row,.pend,.sugg,.grp{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgb(var(--g1)/.2),transparent 70%),var(--glass)!important}
-html.light .knowledge-item,html.light .report-section,html.light .shop-row,html.light .pend,html.light .sugg,html.light .grp{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgb(var(--g1)/.14),transparent 70%),rgba(255,255,255,.85)!important}
-.knowledge-item:hover,.report-section:hover,.grp:hover{border-color:rgb(var(--g2)/.55)!important;box-shadow:0 12px 32px -12px rgb(var(--g2)/.45)}
-.btn-ghost:hover,.chip:hover,.clarify:hover{box-shadow:0 0 18px rgb(var(--g2)/.4)}
+.knowledge-item, .report-section, .shop-row, .pend, .sugg, .grp{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgb(var(--g1)/.2),transparent 70%),var(--glass)!important}
+html.light .knowledge-item, html.light .report-section, html.light .shop-row, html.light .pend, html.light .sugg, html.light .grp{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgb(var(--g1)/.14),transparent 70%),rgba(255,255,255,.85)!important}
+.knowledge-item:hover, .report-section:hover, .grp:hover{border-color:rgb(var(--g2)/.55)!important;box-shadow:0 12px 32px -12px rgb(var(--g2)/.45)}
+.btn-ghost:hover, .chip:hover, .clarify:hover{box-shadow:0 0 18px rgb(var(--g2)/.4)}
 .icon-btn:hover{box-shadow:0 0 18px rgb(var(--g2)/.4)}
-html.light .btn-ghost,html.light .chip,html.light .clarify{background:rgba(255,255,255,.9)!important;color:#334155!important;border-color:rgb(var(--g1)/.28)!important}
+html.light .btn-ghost, html.light .chip, html.light .clarify{background:rgba(255,255,255,.9)!important;color:#334155!important;border-color:rgb(var(--g1)/.28)!important}
 html.light .icon-btn{background:rgba(255,255,255,.9)!important;color:#334155!important;border-color:rgb(var(--g1)/.28)!important}
-html.light .chip.on,html.light #shop-aisle.on,html.light #shop-dict.on{background:var(--grad)!important;color:var(--on)!important}
+html.light .chip.on, html.light #shop-aisle.on, html.light #shop-dict.on{background:var(--grad)!important;color:var(--on)!important}
 html.light .icon-btn.on{background:var(--grad)!important;color:var(--on)!important}
 #main-area .rounded-3xl:focus-within{box-shadow:0 0 0 1px var(--c1),0 0 30px rgb(var(--g2)/.35)}
 .pals{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -384,43 +377,43 @@ html.light .icon-btn.on{background:var(--grad)!important;color:var(--on)!importa
 .pal.sel{border-color:var(--c1)!important;box-shadow:0 0 14px rgb(var(--g1)/.6)}
 .pal:active{transform:scale(.97)}
 button[onclick="shopAddFromBox()"]{align-self:center!important;width:52px;height:52px;padding:0!important;border-radius:16px!important;font-size:22px;flex-shrink:0}
-#shop-dict,#shop-tts{width:56px;min-width:56px;padding:0;border-radius:16px;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+#shop-dict, #shop-tts{width:56px;min-width:56px;padding:0;border-radius:16px;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .sharebar{display:grid!important;grid-template-columns:repeat(4,1fr);gap:8px}
 .sharebar .btn-ghost{padding:10px 2px;font-size:12px;text-align:center;white-space:nowrap;border-radius:14px}
 #panel-4>button{margin-top:16px!important;align-self:flex-start}
 #panel-2>div:last-child{margin-top:8px}
-#shop-voice-status:empty,#shop-pending:empty{display:none}
+#shop-voice-status:empty, #shop-pending:empty{display:none}
 #shop-chips .chip.on{box-shadow:none}
 body{background:radial-gradient(ellipse at 85% -10%,var(--glow) 0,transparent 35%),var(--bg)!important;color:var(--txt)}
 body::before{display:none}
-[style*="background:#030712"],[style*="background:#0d1117"],[style*="background:#111827"],.bg-gray-950{background:var(--card)!important}
-[style*="#1f2937"],[style*="#0f172a"],.border-gray-900{border-color:var(--line)!important}
-[style*="color:#6b7280"],[style*="color:#4b5563"],[style*="color:#374151"],[style*="color:#9ca3af"]{color:var(--muted)!important}
+[style*="background:#030712"], [style*="background:#0d1117"], [style*="background:#111827"], .bg-gray-950{background:var(--card)!important}
+[style*="#1f2937"], [style*="#0f172a"], .border-gray-900{border-color:var(--line)!important}
+[style*="color:#6b7280"], [style*="color:#4b5563"], [style*="color:#374151"], [style*="color:#9ca3af"]{color:var(--muted)!important}
 [style*="color:#00d4ff"]{color:var(--accent)!important}
 [style*="background:#00d4ff"]{background:var(--accent)!important;color:var(--on-accent)!important}
 #sidebar{background:var(--surface)!important;backdrop-filter:none;border-color:var(--line)!important}
-#main-area>div:first-child,#main-area>div:last-child{background:var(--bg)!important;backdrop-filter:none;border-color:var(--line)!important}
-#messages,#messages.dot-bg{background:transparent!important}
-h1,#main-area .font-medium.text-sm{background:none!important;-webkit-background-clip:border-box;background-clip:border-box;color:var(--txt)!important}
-input,textarea,select{color:var(--txt)!important}
-input:not([type=range]):not([type=radio]):not([type=file]):not(#user-input),textarea,select{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px}
+#main-area>div:first-child, #main-area>div:last-child{background:var(--bg)!important;backdrop-filter:none;border-color:var(--line)!important}
+#messages, #messages.dot-bg{background:transparent!important}
+h1, #main-area .font-medium.text-sm{background:none!important;-webkit-background-clip:border-box;background-clip:border-box;color:var(--txt)!important}
+input, textarea, select{color:var(--txt)!important}
+input:not([type=range]):not([type=radio]):not([type=file]):not(#user-input), textarea, select{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px}
 .sidebar-section .glow{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;box-shadow:0 8px 20px var(--logo-sh)!important;animation:none;border-radius:50%}
 .tab-btn{color:var(--muted)}
 .tab-active{background:var(--nav-act)!important;color:var(--accent)!important;box-shadow:none!important}
 .chat-bubble-user{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;box-shadow:none}
-.chat-bubble-ai,.knowledge-item,.report-section,.pend,.sugg,.grp{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:22px;box-shadow:var(--shadow);backdrop-filter:none}
+.chat-bubble-ai, .knowledge-item, .report-section, .pend, .sugg, .grp{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:22px;box-shadow:var(--shadow);backdrop-filter:none}
 .shop-row{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:16px;backdrop-filter:none}
 .chat-bubble-ai{color:var(--txt)}
-.knowledge-item:hover,.report-section:hover,.grp:hover,.shop-row:hover{transform:none;box-shadow:var(--shadow);border-color:var(--accent)!important}
-.btn-primary,html.light .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;box-shadow:0 6px 16px var(--logo-sh)}
+.knowledge-item:hover, .report-section:hover, .grp:hover, .shop-row:hover{transform:none;box-shadow:var(--shadow);border-color:var(--accent)!important}
+.btn-primary, html.light .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;box-shadow:0 6px 16px var(--logo-sh)}
 .btn-primary::after{display:none}
 .btn-primary:hover{box-shadow:0 6px 16px var(--logo-sh);transform:none}
-.btn-ghost,.chip,.clarify,.btn-ghost:hover,.chip:hover,.clarify:hover{background:var(--surface)!important;color:var(--txt)!important;border:1px solid var(--line)!important;backdrop-filter:none;box-shadow:none;transform:none}
+.btn-ghost, .chip, .clarify, .btn-ghost:hover, .chip:hover, .clarify:hover{background:var(--surface)!important;color:var(--txt)!important;border:1px solid var(--line)!important;backdrop-filter:none;box-shadow:none;transform:none}
 .icon-btn, .icon-btn:hover{background:var(--surface)!important;color:var(--txt)!important;border:1px solid var(--line)!important;backdrop-filter:none;box-shadow:none;transform:none}
-.chip.on,#shop-aisle.on,#shop-dict.on{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;border-color:transparent!important}
+.chip.on, #shop-aisle.on, #shop-dict.on{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;border-color:transparent!important}
 .icon-btn.on{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;border-color:transparent!important}
 #shop-mic{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:var(--on-accent)!important;box-shadow:0 10px 26px var(--logo-sh);animation:none!important}
-#shop-mic.recording,.recording{background:var(--red)!important;color:#fff!important}
+#shop-mic.recording, .recording{background:var(--red)!important;color:#fff!important}
 .rip{background:color-mix(in srgb,var(--accent) 35%,transparent)}
 #main-area .rounded-3xl{background:var(--surface)!important;border-color:var(--line)!important}
 #main-area .rounded-3xl:focus-within{box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent);border-color:var(--accent)!important}
@@ -458,7 +451,7 @@ body>div[style*="bottom:24px"]{bottom:calc(96px + env(safe-area-inset-bottom))!i
 .ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--txt);display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow)}
 .cmdin{display:flex;gap:8px;align-items:center}
 .cmdin input{flex:1}
-#home-cmd-in,#dom-in{border-radius:999px!important;padding:11px 18px}
+#home-cmd-in, #dom-in{border-radius:999px!important;padding:11px 18px}
 .sendb{width:46px;height:46px;border-radius:50%;flex-shrink:0;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-size:1.1rem}
 .hint{color:var(--muted);font-size:.78rem;text-align:center;min-height:1.2em;line-height:1.5}
 .sticky{display:flex;justify-content:space-between;align-items:center;background:var(--nav-act);border:1px solid var(--accent);border-radius:999px;padding:6px 8px 6px 14px;font-size:.82rem}
@@ -492,7 +485,7 @@ body>div[style*="bottom:24px"]{bottom:calc(96px + env(safe-area-inset-bottom))!i
 .icos{display:flex;gap:8px;flex-wrap:wrap}
 .icos button{font-size:1.4rem;width:46px;height:46px;border-radius:14px;border:2px solid var(--line);background:var(--card)}
 .icos button.on{border-color:var(--accent)}
-#tabbar,#floatbar{display:none}
+#tabbar, #floatbar{display:none}
 body.carousel #tabbar{display:flex}
 #tabbar{position:fixed;bottom:0;z-index:30;-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border-top:.5px solid var(--line);align-items:flex-end;justify-content:space-around}
 #tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:10px;padding:4px 0;position:relative}
@@ -530,8 +523,8 @@ body.st-home #floatbar #cmdpill{display:flex}
 .tg::after{content:'';position:absolute;top:3px;right:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);transition:transform .2s}
 .tg[aria-pressed="true"]{background:var(--green)}
 .tg[aria-pressed="true"]::after{transform:translateX(-22px)}
-body.hide-home #tabbar [data-go=home],body.hide-chat #tabbar [data-go=chat],body.hide-shop #tabbar [data-go=shop]{display:none}
-body.hide-chat #tab-0,body.hide-kb #tab-1,body.hide-report #tab-3,body.hide-eng #tab-4,body.hide-shop #tab-5{display:none!important}
+body.hide-home #tabbar [data-go=home], body.hide-chat #tabbar [data-go=chat], body.hide-shop #tabbar [data-go=shop]{display:none}
+body.hide-chat #tab-0, body.hide-kb #tab-1, body.hide-report #tab-3, body.hide-eng #tab-4, body.hide-shop #tab-5{display:none!important}
 #ex-text{font-size:.82rem;line-height:1.5;resize:none}
 *{font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Heebo,Arial,sans-serif}
 .wtop{display:flex;justify-content:space-between;align-items:flex-start;padding:calc(14px + env(safe-area-inset-top)) 2px 4px}
@@ -587,7 +580,7 @@ body.hide-chat #tab-0,body.hide-kb #tab-1,body.hide-report #tab-3,body.hide-eng 
 #splash .rule{width:44px;height:3px;border-radius:3px;background:#ffc53d;animation:spUp .45s ease .15s both}
 #splash .sub{font-size:11px;letter-spacing:.34em;margin-right:-.34em;color:#9fb0d0;text-transform:uppercase;animation:spUp .45s ease .2s both}
 #splash .bar{width:150px;height:3px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px;animation:spUp .4s ease .2s both}
-button,.chip,select,.shop-chk{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button, .chip, select, .shop-chk{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .icon-btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .shop-row select.cat-sel{min-height:40px}
 .shop-row button{min-width:40px;min-height:40px}
@@ -598,7 +591,6 @@ button,.chip,select,.shop-chk{touch-action:manipulation;-webkit-tap-highlight-co
 #shop-chips{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:8px 4px 12px}
 </style>
 <style id="layout">
-/* layout.css – sidebar, main area, tab bar, stations, responsive */
 body{margin:0;line-height:inherit}
 body.carousel{overflow:hidden}
 #track::-webkit-scrollbar{display:none}
@@ -617,7 +609,7 @@ body.h-screen{height:100dvh}
 .station{padding-bottom:calc(92px + env(safe-area-inset-bottom))!important}
 body.st-home .station[data-id=home]{padding-bottom:calc(160px + env(safe-area-inset-bottom))!important}
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  *, *::before, *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   #splash{display:none!important}
 }
 </style>
@@ -706,6 +698,7 @@ body.st-home .station[data-id=home]{padding-bottom:calc(160px + env(safe-area-in
                     <span id="temp-val" style="color:#00d4ff">40</span>
                     <span>יצירתי (100)</span>
                 </div>
+                <div id="temp-hint" class="text-xs mt-1" style="color:#6b7280"></div>
             </div>
             <div>
                 <div class="text-xs uppercase tracking-widest mb-3" style="color:#4b5563">פנייה אליך בתשובות</div>
@@ -941,7 +934,6 @@ let synonymMap = safeParse('gl_syns', {
 })
 
 let activeLearningQ = null
-let activeTopic = null      // topic of the last answer (used to resolve pronouns)
 let lastAnswer = null       // {id, userQ} of the last answer shown
 
 const STOP = new Set(["של","על","ב","ל","מ","כ","ו","את","זה","ש","אני","אתה","היא","הוא","אנחנו","אתם","הם","יש","זאת","כן","לא","עם","גם","כי","אם","רק","אבל","כך","כאן","שם","הם","הן","מה","מי","איך","למה","מתי","כמה","אלה","אלו","היה","יהיה","להיות"])
@@ -1083,19 +1075,6 @@ function semanticSearch(query, items) {
 // ("זה" is intentionally excluded: "מה זה X?" is a normal standalone question.)
 const PRONOUNS = new Set(['שלו','שלה','שלהם','שלהן','שלנו','אותו','אותה','אותם','אותן'])
 
-function stripHtml(html) {
-    return String(html || '').replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim()
-}
-
-// history = messages BEFORE the current one. Only the user's own earlier
-// questions are used as context (never the AI's HTML replies).
-function resolvePronouns(message, history, topic) {
-    const words = message.toLowerCase().replace(/[^\u0590-\u05FFa-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean)
-    if (!words.some(w => PRONOUNS.has(w))) return message
-    if (!topic) return message          // only the current topic – previous messages would pollute the context
-    return message + ' ' + topic
-}
-
 // =====================================================================
 //  SENSITIVITY
 // =====================================================================
@@ -1125,97 +1104,6 @@ function getSensLevel() {
     const radios = document.querySelectorAll('input[name="sens-level"]')
     for (const r of radios) if (r.checked) return r.value
     return 'high'
-}
-
-// =====================================================================
-//  TEMPERATURE / RESPONSE VARIATION
-// =====================================================================
-function applyTemperature(matches) {
-    if (matches.length <= 1) return matches[0]
-    const temp = parseInt(document.getElementById('temperature').value) / 100
-    if (temp < 0.3) return matches[0]
-    // softmax sampling: higher temperature = flatter distribution, the best match stays the most likely
-    const maxScore = matches[0].score
-    const weights = matches.map(m => Math.exp((m.score - maxScore) / Math.max(0.05, temp * 0.3)))
-    const sum = weights.reduce((a, b) => a + b, 0)
-    let r = Math.random() * sum
-    for (let i = 0; i < matches.length; i++) { r -= weights[i]; if (r <= 0) return matches[i] }
-    return matches[0]
-}
-
-// =====================================================================
-//  CORE RESPONSE ENGINE
-// =====================================================================
-async function generateResponse(userMsg) {
-    const resolved = resolvePronouns(userMsg, chat.slice(0, -1), activeTopic)
-
-    // Sensitivity is checked on what the user actually wrote, not on added context
-    if (isSensitive(userMsg)) {
-        const lvl = getSensLevel()
-        if (lvl === 'high') return `🚫 זוהה תוכן רגיש – אני לא עונה על נושא זה.<br><small style="color:#6b7280">ניתן לשנות את הגדרות הרגישות בטאב "הגדרות".</small>`
-        if (lvl === 'medium') return `⚠️ <b>שים לב:</b> הנושא הזה זוהה כרגיש.<br><br>${await generateCore(resolved, false, userMsg)}`
-    }
-
-    return await generateCore(resolved, true, userMsg)
-}
-
-async function generateCore(msg, mayLearn, original) {
-    original = original || msg
-
-    // 1. Facts extracted from saved knowledge -> answers to questions never asked before
-    if (mayLearn) {                                                         // conversation acts (praise / thanks / correction ...)
-        const t = parseTeach(original); if (t) return t
-        const act = classifyAct(original)
-        if (act) { const km = searchKB(original); if (!(km.length && km[0].score >= 0.6)) return fmtText(applyAct(act, original)) }
-    }
-    lastAnswer = null
-    if (mayLearn) { const sh = answerFromShop(original); if (sh) return sh }
-    if (mayLearn) { const e = answerFromEng(original); if (e) return e }
-    if (mayLearn) { const f = answerFromFacts(original); if (f) return fmtText(f) }
-
-    // 2. Item search (question + learned paraphrases)
-    let matches = searchKB(msg)
-    if (msg !== original) {
-        const own = searchKB(original.split(/\s+/).filter(w => !PRONOUNS.has(w)).join(' '))
-        if (own.length && own[0].score >= 0.3) {
-            const ctx = new Map(matches.map(m => [m.id, m.score])), top = own[0].score * 0.9
-            matches = own.filter(m => m.score >= top).sort((a, b) => (ctx.get(b.id) || 0) - (ctx.get(a.id) || 0)).concat(own.filter(m => m.score < top))
-        }
-    }
-    if (embedder) matches = applyVectors(matches, await embed(msg))
-    const weak = matches.length === 0 || matches[0].score < 0.3
-    if (SMALLTALK.test(original.trim()) && weak) return 'שלום! 👋 שאל אותי משהו, או למד אותי ידע חדש.'
-
-    // 3. Sentence-level search inside ALL saved answers
-    if (mayLearn && weak) { const hit = sentenceSearch(original); if (hit) return fmtText(toSecondPerson(hit.s)) }
-
-    // 4. Not known -> ask to be taught
-    if (mayLearn && (matches.length === 0 || matches[0].score < 0.15)) {
-        if (isShortUnknown(original)) return teachCard(original)
-        activeLearningQ = original
-        setTimeout(() => {
-            document.getElementById('active-learn-bar').classList.remove('hidden')
-            document.getElementById('active-learn-input').focus()
-        }, 600)
-        return `🤔 לא מצאתי תשובה מדויקת בבסיס הידע שלי לשאלה זו.<br><br>שאלתי אותך למטה – אם תלמד אותי, אזכור לעד! 👇`
-    }
-    if (matches.length === 0) return `לא נמצאה התאמה בבסיס הידע. נסה לנסח אחרת, או הוסף את הידע בלשונית "ידע".`
-
-    // 5. Two almost-equal candidates -> clarify instead of guessing
-    if (mayLearn && msg === original && matches.length > 1 && matches[0].score < 0.5 &&
-        matches[1].score >= matches[0].score * 0.92 && matches[0].a !== matches[1].a) {
-        return `לא בטוח למה התכוונת 🤔 התכוונת ל:<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">` +
-            matches.slice(0, 2).map(m => `<button type="button" class="clarify" onclick="ask(this.textContent)">${escHtml(m.q)}</button>`).join('') + `</div>`
-    }
-
-    const best = applyTemperature(matches)
-    let resp = fmtText(toSecondPerson(pickSentences(best.a, msg)))
-    activeTopic = best.q
-    lastAnswer = { id: best.id, userQ: original }
-    if (best.approved) return resp                       // approved (👍): the answer only
-    return resp + `<div style="margin-top:6px;font-size:12px"><button type="button" onclick="feedback('${best.id}',1,this)">👍</button> <button type="button" onclick="feedback('${best.id}',-1,this)">👎</button></div>
-        <details style="margin-top:6px;font-size:11px;opacity:.7"><summary style="cursor:pointer">למה התשובה הזו?</summary>
-        מילים תואמות: ${escHtml((best.matched || []).join(', ') || '—')}<br>ציון: ${best.score.toFixed(2)} • משוב: ${best.fb || 0}<br>שאלה בבסיס: ${escHtml(best.q)}</details>`
 }
 
 // =====================================================================
@@ -1298,27 +1186,6 @@ function fmtText(t) {
 
 function escHtml(t) {
     return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-}
-
-// =====================================================================
-//  ACTIVE LEARNING
-// =====================================================================
-function submitActiveLearning() {
-    const ans = document.getElementById('active-learn-input').value.trim()
-    const q = activeLearningQ
-    if (!ans || !q) return
-
-    addKnowledge(q, ans, 'active')
-    save()
-    renderKB()
-    updateBadge()
-
-    dismissActiveLearning()
-    toast('✅ למדתי! זה יישאר בזיכרון לעד.', '#10b981')
-
-    chat.push({ role:'ai', content:`✅ תודה! למדתי:<br><b>${escHtml(q)}</b><br>→ ${fmtText(ans)}`, ts:Date.now() })
-    save()
-    renderMessages()
 }
 
 function dismissActiveLearning() {
@@ -1503,9 +1370,6 @@ function generateReport() {
 
     // Chat stats
     const userMsgs = chat.filter(m=>m.role==='user')
-    const avgUserLen = userMsgs.length
-        ? Math.round(userMsgs.reduce((s,m)=>s+m.content.length,0)/userMsgs.length)
-        : 0
 
     // Coverage: how many recent questions found matches
     const recentUserQ = userMsgs.slice(-10).map(m=>m.content)
@@ -1582,23 +1446,6 @@ function exportChat() {
     a.href = uri; a.download = `kms-crm-chat-${new Date().toISOString().slice(0,10)}.json`; a.click()
 }
 
-let undoTimer = null
-function toastUndo(msg, onUndo) {
-    document.getElementById('undo-toast')?.remove()
-    clearTimeout(undoTimer)
-    const el = document.createElement('div')
-    el.id = 'undo-toast'
-    el.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111827;border:1px solid #374151;color:#f9fafb;padding:10px 12px 10px 20px;border-radius:999px;font-size:13px;z-index:9999;display:flex;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(0,0,0,.4)'
-    const span = document.createElement('span')
-    span.textContent = msg
-    const btn = Object.assign(document.createElement('button'), { type: 'button' })
-    btn.textContent = 'בטל'
-    btn.style.cssText = 'background:#00d4ff;color:#030712;font-weight:600;border-radius:999px;padding:4px 14px;cursor:pointer'
-    btn.onclick = () => { clearTimeout(undoTimer); el.remove(); onUndo() }
-    el.append(span, btn)
-    document.body.appendChild(el)
-    undoTimer = setTimeout(() => el.remove(), 8000)
-}
 
 // Deleting a question also deletes the answer right after it; deleting an
 // answer removes only that answer. Every deletion can be undone for 8 seconds.
@@ -1620,14 +1467,37 @@ function clearChat() {
     toastUndo('השיחה נוקתה', () => { chat = snapshot; save(); renderMessages() })
 }
 
-function resetAllData() {
-    if (!confirm('⚠️ למחוק הכל? (ידע, שיחות, הגדרות)')) return
-    ['gl_kb','gl_chat','gl_sens','gl_syns','gl_eng','gl_shop','gl_conv','gl_crm'].forEach(k => localStorage.removeItem(k))
-    location.reload()
+// ---- Temperature slider (0–100): connected to the answer engine (see applyTemperature)
+function renderTemp() {
+    const el = document.getElementById('temperature'); if (!el) return
+    const v = parseInt(el.value); document.getElementById('temp-val').textContent = v
+    const h = document.getElementById('temp-hint')
+    if (h) h.textContent = v < 30 ? 'עקבי: תמיד נבחרת התשובה הכי קרובה לשאלה'
+        : 'גמיש: כשיש כמה תשובות כמעט באותה רמה – לפעמים תיבחר אחרת' + (v >= 70 ? ' (לעיתים קרובות)' : '')
 }
+function updateTempDisplay() { renderTemp(); try { localStorage.setItem('gl_temp', String(parseInt(document.getElementById('temperature').value))) } catch (e) {} }
+function tempRestore() { try { const t = localStorage.getItem('gl_temp'), el = document.getElementById('temperature'); if (t != null && el) el.value = t } catch (e) {} renderTemp() }
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tempRestore); else tempRestore()
 
-function updateTempDisplay() {
-    document.getElementById('temp-val').textContent = parseInt(document.getElementById('temperature').value)
+// Chooses which of the best-matching answers to show first.
+//  slider < 30  → deterministic: always the best match.
+//  slider ≥ 30  → softmax sampling over RELATIVE scores (the engine's scores are not limited to 0–1), only among answers that are
+//                 genuinely close to the best one: a different answer, at least `window` of its score
+//                 (window = 1 − 0.4·slider, never below 60%: slider 40 → 84%, 70 → 72%, 100 → 60%) and never below the
+//                 threshold the best answer itself reached – so a weak answer can never be picked. Higher slider = flatter odds.
+function applyTemperature(matches) {
+    if (!matches || matches.length <= 1) return matches
+    const el = document.getElementById('temperature'), temp = (el ? parseInt(el.value) : 40) / 100
+    if (temp < 0.3) return matches
+    const top = matches[0], floor = top.score >= 0.5 ? 0.5 : 0.3, win = Math.max(0.6, 1 - 0.4 * temp)
+    if (!(top.score > 0)) return matches
+    const pool = [top].concat(matches.slice(1).filter(m => m.score / top.score >= win && m.score >= floor && m.a !== top.a)).slice(0, 4)
+    if (pool.length <= 1) return matches
+    const w = pool.map(m => Math.exp((m.score / top.score - 1) / Math.max(0.05, temp * 0.3))), sum = w.reduce((a, b) => a + b, 0)
+    let r = Math.random() * sum, k = 0
+    for (; k < pool.length - 1; k++) { r -= w[k]; if (r <= 0) break }
+    const chosen = pool[k]
+    return [chosen].concat(matches.filter(m => m !== chosen))
 }
 
 function updateBadge() {
@@ -1640,14 +1510,6 @@ function save() {
     if (typeof updatePipe === 'function') updatePipe()
     localStorage.setItem('gl_kb',   JSON.stringify(kb))
     localStorage.setItem('gl_chat', JSON.stringify(chat))
-}
-
-function toast(msg, color='#10b981') {
-    const el = document.createElement('div')
-    el.style.cssText = `position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:${color};color:#030712;padding:12px 24px;border-radius:999px;font-size:13px;font-weight:600;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.4)`
-    el.textContent = msg
-    document.body.appendChild(el)
-    setTimeout(() => { el.style.opacity='0'; el.style.transition='opacity .3s'; setTimeout(()=>el.remove(),300) }, 2500)
 }
 
 function switchTab(n) {
@@ -1700,19 +1562,6 @@ function bm25Scores(qTok, items) {                                        // sta
         qTok.forEach(t => { if (!tf[t]) return
             sc += Math.log(1 + (N - df[t] + .5) / (df[t] + .5)) * tf[t] * 2.2 / (tf[t] + 1.2 * (.25 + .75 * d.length / avg)) })
         return sc })
-}
-
-function addKnowledge(q, a, source) {                                     // stage 7: duplicate guard
-    const d = semanticSearch(q, kb)[0]
-    if (d && d.score >= 0.8 && confirm('קיימת שאלה דומה:\n"' + d.q + '"\nלעדכן את התשובה שלה במקום להוסיף כפילות?')) {
-        const t = kb.find(i => i.id === d.id)
-        if (t) { t.a = a; t.ts = Date.now(); return t }
-    }
-    const it = { q, a, ts: Date.now(), id: newId() }
-    if (source) it.source = source
-    kb.unshift(it)
-    if (embedder) embed(q).then(v => { it.vec = v.map(x => +x.toFixed(4)); save() })
-    return it
 }
 
 function feedback(id, d, btn) {                                           // stage 7: 👍/👎
@@ -2118,25 +1967,6 @@ function shopAdd(text, voice) {
     return (added.length ? '➕ נוסף: ' + added.map(x => escHtml(x.name) + (x.qty ? ' (' + escHtml(x.qty) + ')' : '') + ' → ' + icon(x.cat) + ' ' + x.cat).join('<br>➕ ') : '') +
         (dup.length ? (added.length ? '<br>' : '') + 'כבר ברשימה: ' + dup.map(escHtml).join(', ') : '') + `<br>📝 ברשימה ${remaining().length} פריטים.`
 }
-function shopBought(text) {
-    const snap = snapShop(), done = [], missing = [], ask = []
-    splitItems(text).forEach(it => {
-        const P = stemsOf(it.name); if (!P.length) return
-        const cand = remaining().map(x => ({ x, sh: stemsOf(x.name).filter(a => P.some(b => stemEq(a, b))).length })).filter(c => c.sh > 0)
-        if (!cand.length) { missing.push(it.name); return }
-        const exact = cand.filter(c => sameStems(stemsOf(c.x.name), P))
-        let pick = exact.length ? exact : (cand.length === 1 ? cand : (() => { const mx = Math.max(...cand.map(c => c.sh)); const top = cand.filter(c => c.sh === mx); return top.length === 1 ? top : null })())
-        if (!pick) { ask.push(cand.map(c => c.x.name)); return }
-        pick.forEach(c => { c.x.bought = true; c.x.boughtTs = Date.now(); recordBuy(c.x); done.push(c.x.name) })
-    })
-    saveShop(); renderShop()
-    let out = []
-    if (done.length) { out.push('✔ סימנתי כנקנה: ' + done.map(escHtml).join(', ')); undoShop(snap, 'סומן כנקנה: ' + done.join(', ')) }
-    if (missing.length) out.push('לא מצאתי ברשימה: ' + missing.map(escHtml).join(', '))
-    ask.forEach(names => out.push('יש כמה אפשרויות — איזה קנית?<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">' + names.map(n => `<button type="button" class="clarify" data-q="קניתי ${escHtml(n)}" onclick="ask(this.dataset.q)">${escHtml(n)}</button>`).join('') + '</div>'))
-    if (!out.length) return null
-    return out.join('<br>') + `<br>📝 נשארו ${remaining().length} לקנות.`
-}
 function shopRemove(text) {
     const snap = snapShop(), gone = []
     splitItems(text).forEach(it => {
@@ -2194,7 +2024,6 @@ function renderShop() {
 }
 function shopSetFilter(c) { shopFilter = c; renderShop() }
 function shopToggle(id) { const i = shop.items.find(x => x.id === id); if (!i) return; const snap = snapShop(); i.bought = !i.bought; if (i.bought) recordBuy(i); saveShop(); renderShop(); if (i.bought) undoShop(snap, 'סומן כנקנה: ' + i.name) }
-function shopCycleCat(id) { const i = shop.items.find(x => x.id === id); if (!i) return; i.cat = allCats()[(allCats().indexOf(i.cat) + 1) % allCats().length]; shop.catMap[stemsOf(i.name).join(' ')] = i.cat; saveShop(); renderShop() }
 function shopDel(id) { const snap = snapShop(), i = shop.items.find(x => x.id === id); if (!i) return; shop.items = shop.items.filter(x => x.id !== id); saveShop(); renderShop(); undoShop(snap, 'נמחק: ' + i.name) }
 function shopAddFromBox() { shopSubmitBox() }
 function shopClearBought() { const snap = snapShop(), n = shop.items.filter(i => i.bought).length; if (!n) return; shop.items = shop.items.filter(i => !i.bought); saveShop(); renderShop(); undoShop(snap, 'נוקו ' + n + ' פריטים שנקנו') }
@@ -2208,12 +2037,6 @@ function shopCopy() {
 function markTabbar(name) {                     // highlights the matching button of the single bottom tab bar (#tabbar)
     const cur = ['home', 'chat', 'shop'].includes(name) ? name : 'more'
     document.querySelectorAll('#tabbar [data-go]').forEach(b => b.classList.toggle('on', b.dataset.go === cur))
-}
-function mobileGo(name) {
-    const map = { chat: null, shop: 5, kb: 1, eng: 4, more: 2 }, t = map[name]
-    document.body.classList.toggle('side-open', t !== null && t !== undefined)
-    if (t !== null && t !== undefined) switchTab(t)
-    markTabbar(name)
 }
 
 // ---- backup / restore of everything (protects against Safari clearing site data)
@@ -2297,7 +2120,7 @@ function handleShopPhrase(ph) {
     return shopStage(segmentStream(ph))
 }
 const IS_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
-let shopRec = null, shopVoiceOn = false, ttsOn = IS_IOS ? localStorage.getItem('gl_tts_ios') === '1' : (localStorage.getItem('gl_tts') ?? '1') !== '0'
+let ttsOn = IS_IOS ? localStorage.getItem('gl_tts_ios') === '1' : (localStorage.getItem('gl_tts') ?? '1') !== '0'
 const plain = h => String(h).replace(/<br>/g, ' • ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
 const APP_BUILD = '2026-11-26.3'
 // Cleans what the iPhone keyboard / dictation / Android IME produce: invisible direction marks, niqqud, NBSP,
@@ -2376,7 +2199,6 @@ function vlog(msg) {
     try { console.log('[voice]', msg) } catch (e) {}
     renderVoiceLog()
 }
-function voiceDiag(msg) { const el = document.getElementById('voice-diag'); if (el) el.textContent = msg; vlog(msg) }
 function voiceEnv() {
     const ua = navigator.userAgent || ''
     return { ios: /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1),
@@ -2411,7 +2233,7 @@ function voiceReset() {                         // reset the session (the recogn
     clearTimeout(Voice.wd)
     const r = Voice.rec; Voice.rec = null; Voice.state = 'idle'; Voice.speak = null
     if (r && Voice.active) { try { r.stop() } catch (e) {} }
-    voiceUI(false, 'chat'); voiceUI(false, 'shop'); shopVoiceOn = false
+    voiceUI(false, 'chat'); voiceUI(false, 'shop')
 }
 const VOICE_ERR = {
     'not-allowed': 'אין הרשאת מיקרופון/זיהוי דיבור – אפשר בהגדרות האייפון (Safari ← מיקרופון) ובהגדרות ← מקלדת ← הכתבה',
@@ -2428,40 +2250,6 @@ function voiceFailed(why) {
 function shopVoiceHint() {
     const st = document.getElementById('shop-voice-status')
     if (st) st.innerHTML = 'זיהוי הדיבור לא מגיב במכשיר הזה. <button type="button" class="clarify" onclick="shopDictateToggle()">⌨️ עבור להכתבה במקלדת</button>'
-}
-function voiceStart(kind, onText) {
-    const SR = voiceSupported()
-    if (!SR) { vlog('אין SpeechRecognition בדפדפן הזה'); toast('הדפדפן לא תומך בזיהוי דיבור – השתמש בהכתבה במקלדת ⌨️', '#f59e0b'); if (kind === 'shop') shopVoiceHint(); return }
-    voiceReset()                                   // always begin from a clean state (no zombie sessions)
-    try { window.speechSynthesis && speechSynthesis.cancel() } catch (e) {}
-    const r = new SR(); let got = false, heard = false
-    Voice.rec = r; Voice.kind = kind; Voice.state = 'starting'; Voice.t0 = Date.now()
-    r.lang = 'he-IL'; r.continuous = false; r.interimResults = false; r.maxAlternatives = 1
-    const on = (name, f) => { r['on' + name] = e => { if (Voice.rec !== r) return; f(e) } }   // an old session can never act on the new one
-    on('start', () => { if (Voice.state === 'stopping') { try { r.abort() } catch (e) {} return } Voice.state = 'listening'; clearTimeout(Voice.wd); voiceUI(true, kind); voiceDiag('מקשיב… דבר עכשיו') })
-    on('audiostart', () => { heard = true; vlog('audiostart – המיקרופון נפתח') })
-    on('soundstart', () => { heard = true; vlog('soundstart – נקלט קול') })
-    on('speechstart', () => { heard = true; vlog('speechstart – נקלט דיבור') })
-    on('speechend', () => vlog('speechend')); on('soundend', () => vlog('soundend')); on('audioend', () => vlog('audioend')); on('nomatch', () => vlog('nomatch – לא זוהה'))
-    on('result', e => {
-        const t = ((e.results[e.results.length - 1] || [])[0] || {}).transcript; if (!t || !t.trim()) return
-        got = true; heard = true; Voice.fails = 0; voiceDiag('שמעתי: ' + t.trim()); onText(t.trim())
-    })
-    on('error', e => {
-        vlog('error: ' + e.error + (e.message ? ' – ' + e.message : ''))
-        if (e.error !== 'aborted' && VOICE_ERR[e.error]) toast(VOICE_ERR[e.error], '#f59e0b')
-        if (e.error !== 'aborted' && e.error !== 'no-speech') voiceFailed(e.error)
-        setTimeout(() => { if (Voice.rec === r) voiceReset() }, 500)      // some browsers never send "end" after an error
-    })
-    on('end', () => {
-        clearTimeout(Voice.wd); const sp = Voice.speak; Voice.rec = null; Voice.state = 'idle'; Voice.speak = null
-        voiceUI(false, kind); voiceDiag(got ? 'מוכן – לחץ על המיקרופון לפקודה הבאה' : 'לא נקלט דיבור – לחץ שוב')
-        if (!heard && !got) voiceFailed('הסתיים בלי שהמיקרופון נפתח')
-        if (sp) speakHe(sp)                        // speak only AFTER listening has fully ended
-    })
-    voiceUI(true, kind, '⏳ מפעיל… (אשר את חלון ההרשאה אם מופיע)'); voiceDiag('מפעיל את הזיהוי… (ייתכן חלון הרשאה)')
-    Voice.wd = setTimeout(() => { if (Voice.rec === r && Voice.state === 'starting') { voiceReset(); voiceDiag('המיקרופון לא הגיב'); toast('המיקרופון לא הגיב – לחץ שוב', '#f59e0b'); voiceFailed('לא התחיל תוך ' + Math.round(Voice.wdMs / 1000) + ' שניות') } }, Voice.wdMs)
-    try { r.start(); vlog('start() נקרא') } catch (e) { voiceReset(); voiceDiag('start נכשל: ' + e.message); toast('לא הצלחתי להפעיל את המיקרופון – לחץ שוב', '#f59e0b'); voiceFailed('start() זרק ' + e.name) }
 }
 const diag = m => { const el = document.getElementById('voice-diag'); if (el) el.textContent = m }
 // כל לחיצה פועלת מיד:  כבוי→מתחיל · מקשיב→סוגר · באמצע סגירה→מתחיל מיד כשהסגירה מסתיימת · לחיצה בזמן "ממתין להתחלה"→מבטל
@@ -2515,19 +2303,6 @@ function shopDictateToggle() {
         if (st) st.textContent = '⌨️ מצב הכתבה פעיל: פתח את המקלדת ולחץ על המיקרופון שלה'
         vlog('מצב הכתבה במקלדת: פעיל')
     } else { clearTimeout(shopBoxTimer); if (el) el.placeholder = 'הדבק רשימה או כתוב: חלב, ביצים, 2 קילו עגבניות'; if (st) st.textContent = ''; vlog('מצב הכתבה במקלדת: כבוי') }
-}
-function shopBoxInput() {                       // dictated text arrives while typing → process after a pause
-    if (!shopDictate) return
-    clearTimeout(shopBoxTimer)
-    shopBoxTimer = setTimeout(() => { const el = document.getElementById('shop-in'); if (el && el.value.trim().length >= 2) shopSubmitBox() }, shopDictateMs)
-}
-function shopSubmitBox() {
-    const el = document.getElementById('shop-in'); if (!el) return; const text = el.value.trim(); if (!text) return
-    clearTimeout(shopBoxTimer); el.value = ''
-    const cmd = answerFromShop(text)               // commands work in the box too ("קניתי חלב")
-    const r = cmd !== null ? cmd : (shopDictate ? handleShopPhrase(text) : shopAdd(text))
-    if (/לא הבנתי/.test(r)) toast(plain(r), '#f59e0b'); else if (cmd !== null || shopDictate) shopVoiceStatus(text, r)
-    if (shopDictate) el.focus()
 }
 
 // =====================================================================
@@ -2610,25 +2385,6 @@ function inferAct(t) {                                   // final letters normal
     if (/שלומ|היי|ברכה/.test(x)) return 'greet'
     if (/להתראות|ביי|פרידה/.test(x)) return 'bye'
     return null
-}
-function isShortUnknown(m) { const n = normPhrase(m), w = n.split(' ').filter(Boolean); return w.length >= 1 && w.length <= 3 && !/\?/.test(m) && !/^(מה|מי|איך|למה|מתי|איפה|כמה|האם)\s/.test(n) }
-function teachCard(ph) {
-    const e = escHtml(ph), b = (a, l) => `<button type="button" class="clarify" data-p="${e}" onclick="teachAct(this.dataset.p,'${a}')">${l}</button>`
-    return `🤔 "${e}" – לא בטוח מה הכוונה. אפשר להסביר לי?<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${b('praise', '👍 אישור לתשובה הקודמת')}${b('neg', '✏️ תיקון')}${b('newq', '❓ שאלה חדשה')}${b('ack', '🙈 להתעלם')}</div>` +
-        `<div style="margin-top:8px;display:flex;gap:6px"><input class="teach-in field" data-p="${e}" placeholder="או הסבר במילים שלך…" style="flex:1;font-size:13px;padding:6px 10px"><button type="button" class="clarify" onclick="teachFree(this)">שמור</button></div>`
-}
-function teachAct(ph, act, note) {
-    if (act === 'newq') { openLearnBar(ph); return }
-    addRule(ph, act, note)
-    const reply = applyAct(act, ph)
-    chat.push({ role: 'ai', content: escHtml(reply) + `<br><span style="font-size:11px;opacity:.7">הבנתי 🙂 מעכשיו "${escHtml(ph)}" = ${ACT_HE[act]}.</span>`, ts: Date.now() })
-    save(); renderMessages()
-}
-function teachFree(btn) {
-    const inp = btn.parentNode.querySelector('.teach-in'), text = inp.value.trim(); if (!text) return
-    const act = inferAct(text)
-    if (!act) { toast('לא הצלחתי להבין מההסבר – בחר אחת מהאפשרויות', '#f59e0b'); return }
-    teachAct(inp.dataset.p, act, text)
 }
 function parseTeach(msg) {                              // "כשאני כותב X אני מתכוון Y" / "כשאני אומר X תענה: Y"
     let m = msg.trim().match(/^כשאני\s+(?:כותב|אומר|רושם|כותבת)\s+(.+?)\s+תענה(?:\s+לי)?[:\s]+(.+)$/)
@@ -2715,7 +2471,6 @@ function pendRender() {
             <button type="button" onclick="pendDel(${i})" style="color:#ef4444">✕</button></div>`).join('') +
         `<div style="display:flex;gap:8px;margin-top:6px"><button type="button" class="btn-primary" style="flex:1;padding:10px" onclick="pendCommit()">✅ הוסף עכשיו</button><button type="button" class="btn-ghost" onclick="pendCancel()">ביטול</button></div></div>`
 }
-function pendStart() { clearInterval(pend.timer); pend.held = false; pend.left = Math.round(confirmMs() / 1000); pend.timer = setInterval(() => { if (!pend) return; if (--pend.left <= 0) pendCommit(); else pendRender() }, 1000) }
 function shopStage(items) {
     if (!items.length) return 'לא הבנתי מה להוסיף. למשל: "חלב קוטג׳ סטייק עוף".'
     if (confirmMs() === 0) return shopAdd(items)
@@ -2852,7 +2607,6 @@ window.onload = () => {
    הוא דורס פונקציות קיימות (קול, הכתבה, אישור פריטים) ומוסיף CSS קטן. */
 (function () {
   // ---------- 1. זיהוי סביבה ----------
-  const iosStandalone = () => { const e = voiceEnv(); return e.ios && e.standalone }
   const noWebSpeech = () => !voiceSupported()
   const setDiag = m => { const el = document.getElementById('voice-diag'); if (el) el.textContent = m }
 
@@ -3189,7 +2943,7 @@ window.onload = () => {
     { id: 'shopping', name: 'קניות', icon: '🛒', kw: ['קניות', 'סופר'], desc: 'רשימות מוצרים ורכש', link: 'shop' },
     { id: 'general', name: 'כללי', icon: '📝', kw: ['הערה', 'הערות', 'רעיון', 'רעיונות', 'כללי', 'תזכורת', 'תזכורות'], desc: 'הערות, רעיונות ותזכורות' }]
   let crm = (() => { try { const x = JSON.parse(localStorage.getItem('gl_crm')); if (x && Array.isArray(x.domains) && Array.isArray(x.records)) return x } catch (e) {} return { domains: DEF.map(d => ({ ...d })), records: [] } })()
-  let lastRecId = null, lastRecTs = 0, lastDom = null, lastDomTs = 0, scope = null, askText = null, last = null, sheet = null, newIco = '📁', fb = false, fbTimer = null, testRes = null
+  let lastRecId = null, lastRecTs = 0, lastDom = null, lastDomTs = 0, scope = null, scopeTs = 0, lastUnknown = '', askText = null, last = null, sheet = null, newIco = '📁', fb = false, fbTimer = null, testRes = null
   const dom = id => crm.domains.find(d => d.id === id)
   const snap = () => JSON.stringify(crm)
   const fmt = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0')
@@ -3307,7 +3061,7 @@ window.onload = () => {
   let cleanAsk = null, cleanPending = null
   const jlen = k => { try { const x = JSON.parse(localStorage.getItem(k)); return Array.isArray(x) ? x.length : x && typeof x === 'object' ? Object.keys(x).length : 0 } catch (e) { return 0 } }
   const lsKB = () => { let n = 0; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); n += k.length + (localStorage.getItem(k) || '').length } } catch (e) {} return Math.round(n * 2 / 1024) }
-  const SETTING_KEYS = ['gl_theme', 'gl_palette', 'gl_view', 'gl_tts', 'gl_tts_ios', 'gl_speak', 'gl_confirm_ms', 'gl_addr', 'gl_ui', 'gl_brief', 'gl_brief_day', 'gl_station', 'kms_cal_cfg']
+  const SETTING_KEYS = ['gl_temp', 'gl_theme', 'gl_palette', 'gl_view', 'gl_tts', 'gl_tts_ios', 'gl_speak', 'gl_confirm_ms', 'gl_addr', 'gl_ui', 'gl_brief', 'gl_brief_day', 'gl_station', 'kms_cal_cfg']
   const nonShop = r => dom(r.domain) && dom(r.domain).link !== 'shop'
   function cleanItems() {
     const it = [
@@ -3321,6 +3075,7 @@ window.onload = () => {
       { k: 'sessions', icon: '🗂️', name: 'שיחות שמורות', n: ses },
       { k: 'kb', icon: '📚', name: 'מאגר הידע', n: kb.length },
       { k: 'eng', icon: '🔌', name: 'ידע הנדסי (מחברים וכללים)', n: eng.connectors.length + eng.rules.length },
+      { k: 'alias', icon: '🗣️', name: 'קיצורי פקודות שלימדתי', n: Object.keys(aliases).length },
       { k: 'conv', icon: '🧠', name: 'למידת שיחה (כללים שלימדת)', n: (conv.rules || []).length + Object.keys(conv.custom || {}).length + Object.keys(conv.extra || {}).length },
       { k: 'bdays', icon: '🎂', name: 'ימי הולדת שמורים', n: jlen('kms_cal_bdays') },
       { k: 'vacs', icon: '🏖️', name: 'חופשות שמורות', n: jlen('kms_cal_vac') },
@@ -3351,6 +3106,7 @@ window.onload = () => {
     if (k === 'chat') { if (!chat.length) return '🧹 אין שיחה לנקות'; clearChat(); return '🧹 השיחה נוקתה' }
     if (k === 'kb') { const sn = kb.slice(), n = kb.length; if (!n) return '🧹 המאגר ריק'; kb = []; save(); renderKB(); toastUndo('מאגר הידע נוקה', () => { kb = sn; save(); renderKB() }); return '🧹 מאגר הידע נוקה (' + n + ')' }
     if (k === 'eng') { const sn = JSON.stringify(eng); eng = { connectors: [], rules: [] }; saveEng(); renderEng(); toastUndo('הידע ההנדסי נוקה', () => { eng = JSON.parse(sn); saveEng(); renderEng() }); return '🧹 הידע ההנדסי נוקה' }
+    if (k === 'alias') { const sn = JSON.stringify(aliases), n = Object.keys(aliases).length; if (!n) return '🧹 אין קיצורים'; aliases = {}; saveAliases(); toastUndo('הקיצורים נוקו', () => { aliases = JSON.parse(sn); saveAliases() }); return '🧹 נוקו ' + n + ' קיצורים' }
     if (k === 'conv') { const sn = JSON.stringify(conv); conv = { rules: [], custom: {}, extra: {} }; saveConv(); toastUndo('למידת השיחה נוקתה', () => { conv = JSON.parse(sn); saveConv() }); return '🧹 למידת השיחה נוקתה' }
     if (k === 'sessions') return later(['gl_sessions'], '🧹 השיחות השמורות נוקו – מרענן…')
     if (k === 'bdays') return later(['kms_cal_bdays'], '🧹 ימי ההולדת נוקו – מרענן…')
@@ -3371,6 +3127,7 @@ window.onload = () => {
     if (/(?:שיחה|צאט|הצאט|היסטוריה|היסטוריית)/.test(w)) return 'chat'
     if (/(?:הנדסי|מחברים)/.test(w)) return 'eng'
     if (/(?:מאגר|ידע)/.test(w)) return 'kb'
+    if (/(?:קיצורים|קיצורי פקודות|פקודות שלמדתי|פקודות שלימדתי)/.test(w)) return 'alias'
     if (/(?:למידה|למדתי|לימדתי)/.test(w)) return 'conv'
     if (/(?:ימי הולדת|יום הולדת)/.test(w)) return 'bdays'
     if (/(?:חופשות|חופשה)/.test(w)) return 'vacs'
@@ -3517,17 +3274,174 @@ window.onload = () => {
   }
 
   // ---------- THE VOICE ROUTER ----------
-  function route(raw, defScope) {
+  // ========= שיחה · פקודות על כל הכלי · למידת קיצורים =========
+  const ALIAS_KEY = 'gl_alias'
+  let aliases = (() => { try { const x = JSON.parse(localStorage.getItem(ALIAS_KEY)); return x && typeof x === 'object' && !Array.isArray(x) ? x : {} } catch (e) { return {} } })()
+  const saveAliases = () => { try { localStorage.setItem(ALIAS_KEY, JSON.stringify(aliases)) } catch (e) {} }
+  const phrase = t => cleanSpeech(t).replace(/[״"׳'’“”]/g, '').replace(/[?!.,;:…]/g, '').replace(/\s+/g, ' ').trim()
+  const QW = /^(?:מה|מי|מתי|איפה|למה|איך|כמה|האם|איזה|איזו|אילו|מדוע|למי|לאן|מאיפה|מאיזה)(?:\s|$)/
+  const splitCmds = y => String(y).split(/\s*(?:;|\sואז\s|\sואחר כך\s|\sאחר כך\s)\s*/).map(x => x.trim()).filter(Boolean)
+  const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+  // ---- learned shortcuts ("when I say X do Y"), optional {x} placeholder, several steps with "ואז"
+  function aliasLookup(t) {
+    const p = phrase(t); if (!p || !Object.keys(aliases).length) return null
+    if (aliases[p]) return { key: p, cmds: aliases[p].cmds }
+    for (const k of Object.keys(aliases)) {
+      if (!k.includes('{x}')) continue
+      const m = p.match(new RegExp('^' + k.split('{x}').map(reEsc).join('(.+?)') + '$'))
+      if (m) return { key: k, cmds: aliases[k].cmds.map(c => c.replace(/\{x\}/g, m[1])) }
+    }
+    return null
+  }
+  function runAlias(a) {
+    const e = aliases[a.key]; if (e) { e.uses = (e.uses || 0) + 1; saveAliases() }
+    return a.cmds.map(c => { const r = route(c, null, true, true); return r == null ? '⚠️ לא הבנתי את ״' + esc(c) + '״ (מתוך הקיצור ״' + esc(a.key) + '״). אפשר לומר ״שכח ' + esc(a.key) + '״' : r }).join('<br>')
+  }
+  function teach(key, ys) {
+    const k = phrase(key), cmds = splitCmds(ys)
+    if (!k || k.length < 2 || !cmds.length) return '🤔 לא הבנתי מה ללמוד. למשל: ״כשאני אומר בוקר טוב תציג סיכום ואז לוח שנה״'
+    if (!aliases[k] && Object.keys(aliases).length >= 200) return '⚠️ יש כבר 200 קיצורים – שכח כמה קודם'
+    const before = JSON.stringify(aliases); aliases[k] = { cmds, uses: 0, ts: Date.now() }; saveAliases()
+    toastUndo('נלמד קיצור', () => { aliases = JSON.parse(before); saveAliases() })
+    return '🧠 למדתי: ״' + esc(k) + '״ ← ' + cmds.map(c => '״' + esc(c) + '״').join(' ואז ') + '. נסה לומר אותו.'
+  }
+  function findAlias(x) {
+    const p = phrase(x), keys = Object.keys(aliases); if (aliases[p]) return p
+    const c = keys.filter(k => k.includes(p) || p.includes(k)); return c.length === 1 ? c[0] : null
+  }
+  function listAliases() {
+    const ks = Object.keys(aliases); if (!ks.length) return '🧠 עוד לא לימדת אותי קיצורים. למשל: ״כשאני אומר בוקר טוב תציג סיכום ואז לוח שנה״'
+    return '🧠 <b>קיצורים שלימדת (' + ks.length + ')</b><br>' + ks.slice(0, 15).map(k => '• ״' + esc(k) + '״ ← ' + aliases[k].cmds.map(c => esc(c)).join(' ואז ')).join('<br>') + (ks.length > 15 ? '<br>…ועוד ' + (ks.length - 15) : '') + '<br><small>למחיקה: ״שכח ' + esc(ks[0]) + '״</small>'
+  }
+  function learnCmd(t) {
+    let m
+    if ((m = t.match(/^(?:כשאני|כש|בכל פעם שאני|בכל פעם ש)\s+(?:אומר|כותב|שואל|מבקש|קורא)?\s*(.+?)\s+(?:אז\s+)?((?:תעשה|תבצע|תריץ|תפעיל|תעשי|תבצעי|תציג|תראה|תפתח|תעבור|תקבע|תוסיף|תשלח|תגבה|תנקה|תדליק|תכבה|תסמן|תמחק|תרשום|תחפש)(?:\s+.+)?)$/))) {
+      const act = m[2].replace(/^(?:תעשה|תבצע|תריץ|תפעיל|תעשי|תבצעי)\s+/, '')              // "תעשה X" → X ; "תציג סיכום" keeps its verb
+      return teach(m[1], act)
+    }
+    if ((m = t.match(/^(?:למד|תלמד|למדי|תלמדי)\s+(?:פקודה|קיצור)\s*[:：]?\s*(.+?)\s*(?:=>|=|←|->|אומר|פירושו|שעושה|שמבצע)\s*(.+)$/))) return teach(m[1], m[2])
+    if ((m = t.match(/^קיצור\s*[:：]?\s*(.+?)\s*(?:=>|=|←|->|אומר|פירושו)\s*(.+)$/))) return teach(m[1], m[2])
+    if ((m = t.match(/^(?:זה אומר|הכוונה (?:ל-?|ל)|כוונתי (?:ל-?|ל)|תבין את זה כ-?|תבין זאת כ-?)\s*(.+)$/))) {
+      const u = lastUnknown; if (!u) return '🤔 אין הודעה קודמת שלא הבנתי'
+      const r = route(m[1], null, true, true); if (r == null) return '🤔 גם ״' + esc(m[1]) + '״ לא הבנתי כפקודה, לכן לא שמרתי'
+      return r + '<br>' + teach(u, m[1])
+    }
+    if (/^(?:מה למדת|מה לימדתי אותך|אילו (?:קיצורים|פקודות) (?:יש|למדת)|(?:הצג|תציג|תראה|רשימת)\s+(?:את\s+)?(?:ה)?(?:קיצורים|פקודות שלמדת|פקודות שלימדתי|פקודות שלי))$/.test(t)) return listAliases()
+    if (/^(?:שכח|תשכח|מחק|תמחק)\s+(?:את\s+)?(?:כל\s+)?(?:ה)?(?:קיצורים|פקודות שלמדת)$/.test(t)) return cleanDo('alias')
+    if ((m = t.match(/^(?:שכח|תשכח|מחק|תמחק|הסר|תסיר)\s+(?:את\s+)?(?:ה)?(?:קיצור|פקודה)\s+(.+)$/)) || (m = t.match(/^(?:שכח|תשכח)\s+(?:את\s+)?(.+)$/))) {
+      const k = findAlias(m[1])
+      if (k) { const before = JSON.stringify(aliases); delete aliases[k]; saveAliases(); toastUndo('הקיצור נשכח', () => { aliases = JSON.parse(before); saveAliases() }); return '🧠 שכחתי את ״' + esc(k) + '״' }
+      if (/קיצור|פקודה/.test(t)) return '🤔 לא מצאתי קיצור כזה'
+    }
+    return null
+  }
+
+  // ---- commands over the whole tool
+  const SCREENS = [['home', 'בית', /^(?:בית|הבית|ראשי|מסך הבית|דף הבית|מסך ראשי)$/], ['chat', 'שיחה', /^(?:שיחה|צאט|הצאט|מסך שיחה|מסך הצאט)$/], ['shop', 'קניות', /^(?:קניות|הקניות|רשימת קניות|רשימת הקניות|מסך קניות)$/],
+    ['kb', 'ידע', /^(?:ידע|מאגר ידע|מאגר הידע|הידע|מסך ידע)$/], ['eng', 'הנדסה', /^(?:הנדסה|הנדסי|ידע הנדסי|מחברים|ההנדסה)$/], ['report', 'דוח', /^(?:דוח|הדוח|דוחות|דו ח)$/], ['settings', 'הגדרות', /^(?:הגדרות|ההגדרות|מסך הגדרות)$/]]
+  function gotoScreen(id) {
+    if (document.body.classList.contains('carousel')) { closeSheet(); goStation(id) }
+    else switchTab({ chat: 0, kb: 1, settings: 2, report: 3, eng: 4, shop: 5, home: 0 }[id])
+  }
+  const PAL = { watch: ['ווטש', 'שעון'], night: ['לילה', 'לילה כחול', 'כהה', 'חשוך'], forest: ['יער', 'ירוק'], dusk: ['דמדומים', 'סגול'], graphite: ['גרפיט', 'שחור', 'אפור'], paper: ['נייר', 'בהיר', 'יום', 'לבן'], sunrise: ['זריחה', 'כתום'], mint: ['מנטה', 'טורקיז'] }
+  const recLine = r => '• ' + (r.done ? '☑️ ' : '⬜ ') + (dom(r.domain) ? dom(r.domain).icon + ' ' : '') + (r.pri === 'urgent' ? '🔴 ' : r.pri === 'high' ? '🟠 ' : '') + esc(r.title) + (r.due ? ' · ' + esc(dueLabel(r.due)) + (r.time ? ' ' + r.time : '') : '')
+  const recList = (title, arr) => !arr.length ? '📋 ' + title + ': אין כלום 🎉' : '📋 <b>' + title + ' (' + arr.length + ')</b><br>' + arr.slice(0, 8).map(recLine).join('<br>') + (arr.length > 8 ? '<br>…ועוד ' + (arr.length - 8) : '')
+  const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '').localeCompare(b.time || '')
+  function findRecs(q, pred) {
+    const P = stemsOf(q); if (!P.length) return []
+    return crm.records.filter(pred).map(r => ({ r, sh: stemsOf(r.title).filter(a => P.some(b => stemEq(a, b))).length })).filter(x => x.sh > 0).sort((a, b) => b.sh - a.sh || (b.r.ts || 0) - (a.r.ts || 0)).map(x => x.r)
+  }
+  function capText() {
+    return '🤖 <b>אני מבין פקודות על כל הכלי, וגם אפשר לשוחח:</b><br>' + [
+      ['✅ משימות ותחומים', 'משימה לבדוק ספק מחר · לקוח חדש דנה · סיימתי בדוק ספק'],
+      ['🗓️ פגישות', 'קבע פגישה עם דנה ל-3 בדצמבר בשעה 10:00 · דחה את הפגישה למחר'],
+      ['🛒 קניות', 'הוסף חלב וביצים · קניתי חלב · מה ברשימה'],
+      ['📆 לוח שנה', 'מתי כניסת שבת · ימי חופשה מומלצים · שלח ברכה למי שחוגג היום'],
+      ['📋 שאילתות', 'מה יש לי היום · כמה משימות פתוחות · מה באיחור · מה יש בלקוחות'],
+      ['🧭 ניווט', 'פתח קניות · פתח הגדרות · סיכום היום'],
+      ['🎨 תצוגה', 'מצב כהה · ערכת נושא יער · הגדר טמפרטורה ל-70'],
+      ['🔊 קול', 'כבה חיווי קולי לקניות · תפסיק לדבר'],
+      ['🧹 ניקוי וגיבוי', 'נקה משימות שבוצעו · נקה מטמון · גבה את הנתונים'],
+      ['🧠 למידה', 'כשאני אומר בוקר טוב תציג סיכום ואז לוח שנה · מה למדת · שכח בוקר טוב']
+    ].map(x => x[0] + ': ' + esc(x[1])).join('<br>') + '<br>ולא הבנתי משהו? אמור ״זה אומר …״ ואלמד.'
+  }
+  function appCmd(t, cmdOnly) {
+    let m
+    // navigation
+    if ((m = t.match(/^(?:פתח|תפתח|עבור|תעבור|לך|תלך|הצג|תציג|תראה|הראה|חזור)\s+(?:אל\s+|ל-?|את\s+)?(?:ה)?(?:מסך\s+)?(.+)$/))) {
+      const w = phrase(m[1]), sc = SCREENS.find(x => x[2].test(w) || x[2].test('ה' + w))
+      if (sc) { gotoScreen(sc[0]); return '🧭 עברתי ל<b>' + sc[1] + '</b>' }
+      if (/^עוד$/.test(w)) { sheet = { type: 'more' }; renderSheet(); return '🧭 פתחתי את ״עוד״' }
+      if (/^(?:סיכום|סיכום יומי|סיכום היום|סיכום הבוקר)$/.test(w)) { openBrief(false); return '☀️ פתחתי את סיכום היום' }
+      if (/^(?:ייצוא|יצוא|ייצוא משימות)$/.test(w)) { openExport(); return '📤 פתחתי את הייצוא' }
+    }
+    if (/^(?:סיכום(?:\s+(?:יומי|היום|הבוקר))?|תן לי סיכום(?:\s+יומי)?|הסיכום היומי)$/.test(t)) { openBrief(false); return '☀️ פתחתי את סיכום היום' }
+    if (/^(?:ייצוא|ייצא|תייצא|יצוא)(?:\s+(?:את\s+)?(?:ה)?משימות)?$/.test(t)) { openExport(); return '📤 פתחתי את הייצוא' }
+    // theme
+    if ((m = t.match(/^(?:עבור|תעבור|החלף|תחליף|שנה|תשנה|הפעל|תפעיל|תן|תני|שים|תשים)\s+(?:לי\s+)?(?:את\s+)?(?:ה)?(?:ל|ל-)?\s*(?:מצב\s+|ערכת נושא\s+|ערכה\s+|נושא\s+|תצוגה\s+)?(.+)$/)) || (m = t.match(/^(?:מצב|ערכת נושא|ערכה)\s+(.+)$/))) {
+      const w = phrase(m[1]).replace(/^ה/, ''), id = Object.keys(PAL).find(k => PAL[k].includes(w))
+      if (id && typeof window.setPalette === 'function') { window.setPalette(id); return '🎨 עברתי לערכה <b>' + esc(PAL[id][0]) + '</b>' }
+    }
+    // temperature slider
+    { let v = null
+      if ((m = t.match(/^(?:הגדר|תגדיר|שנה|תשנה|קבע|תקבע|שים|תשים)\s+(?:את\s+)?(?:ה)?(?:טמפרטורה|יצירתיות)\s+(?:ל-?|ל)?\s*(\d{1,3})$/))) v = Math.max(0, Math.min(100, +m[1]))
+      else if ((m = t.match(/^(?:תהיה|היה|תהי|תהיי)\s+(עקבי|עקבית|מדויק|מדויקת|יציב|יציבה|גמיש|גמישה|יצירתי|יצירתית)$/))) v = /עקבי|מדויק|יציב/.test(m[1]) ? 10 : /גמיש/.test(m[1]) ? 60 : 90
+      const el = document.getElementById('temperature')
+      if (v !== null && el) { el.value = v; updateTempDisplay(); return '🎚️ הטמפרטורה ' + v + ' – ' + (v < 30 ? 'עקבי: תמיד התשובה הכי קרובה' : 'גמיש: לפעמים תיבחר תשובה קרובה אחרת') } }
+    // backup
+    if (/^(?:גבה|תגבה|גיבוי|עשה גיבוי|תעשה גיבוי)(?:\s+(?:את\s+)?(?:הנתונים|הכל|הכול))?$/.test(t)) { backupAll(); return '⬇️ הורדתי קובץ גיבוי של כל הנתונים' }
+    if (/^(?:שחזר|תשחזר|שחזור)(?:\s+(?:מגיבוי|מקובץ|נתונים))?$/.test(t)) { const f = document.querySelector('input[onchange*="restoreAll"]'); if (f) try { f.click() } catch (e) {} return '♻️ בחר קובץ גיבוי לשחזור (אם לא נפתח חלון: הגדרות ← שחזור מקובץ)' }
+    // questions about the data
+    { const open = () => crm.records.filter(r => !r.done && nonShop(r)), td = today(), tm = fmt(new Date(Date.now() + 864e5)), wk = fmt(new Date(Date.now() + 7 * 864e5))
+      if ((m = t.match(/^(?:מה|אילו משימות|איזה משימות)\s+(?:יש\s+לי|המשימות שלי|משימות שלי|עומד לפני|בלו[״"]?ז)\s*(היום|מחר|השבוע|בשבוע הקרוב)?$/))) {
+        const w = m[1] || '', a = open().filter(r => w === 'היום' ? r.due === td : w === 'מחר' ? r.due === tm : w ? (r.due && r.due >= td && r.due <= wk) : true).sort(byDue)
+        return recList(w ? 'משימות ' + (w === 'היום' || w === 'מחר' ? 'ל' : 'ב') + w : 'משימות פתוחות', a) }
+      if (/^(?:מה|אילו)\s+(?:פתוח|הפתוחות|המשימות הפתוחות|משימות פתוחות)$/.test(t)) return recList('משימות פתוחות', open().sort(byDue))
+      if (/^(?:מה|אילו משימות|איזה משימות)\s+(?:באיחור|מאחרות|התעכבו|שעבר זמנן)$/.test(t)) return recList('באיחור', open().filter(r => r.due && r.due < td).sort(byDue))
+      if (/^כמה\s+(?:משימות|רשומות|דברים)\s+(?:פתוחות|פתוחים|יש לי|נשארו|נותרו)$/.test(t)) { const a = open(); return '📋 יש ' + a.length + ' משימות פתוחות' + (a.filter(r => r.due && r.due < td).length ? ', מהן ' + a.filter(r => r.due && r.due < td).length + ' באיחור' : '') }
+      if ((m = t.match(/^מה\s+(?:יש\s+)?(?:ב|ל)?(?:תחום\s+)?(.+)$/)) && !/^(?:רשימ|קניות|הקניות)/.test(m[1])) { const d = domOf(m[1].split(/\s+/)[0]); if (d && d.link !== 'shop') return recList(d.icon + ' ' + esc(d.name), crm.records.filter(r => r.domain === d.id && !r.done).sort(byDue)) } }
+    // record operations
+    if ((m = t.match(/^(?:מחק|תמחק|הסר|תסיר)\s+(?:את\s+)?(?:ה)?(?:משימה|רשומה|פגישה)?\s*(.+)$/))) {
+      const c = findRecs(m[1], nonShop)
+      if (c.length) { const before = snap(); crm.records = crm.records.filter(r => r !== c[0]); last = before; saveCrm(); toastUndo('נמחק', () => { crm = JSON.parse(before); saveCrm() }); return '🗑️ נמחק: ' + esc(c[0].title) + (c.length > 1 ? ' (יש עוד ' + (c.length - 1) + ' דומות)' : '') }
+    }
+    if ((m = t.match(/^(?:פתח מחדש|החזר|תחזיר|בטל סיום של|החזר לפתוח)\s+(?:את\s+)?(.+)$/))) {
+      const c = findRecs(m[1], r => r.done && nonShop(r)); if (c.length) { last = snap(); c[0].done = false; saveCrm(); return '↩️ נפתח מחדש: ' + esc(c[0].title) }
+    }
+    if ((m = t.match(/^(?:סמן|תסמן|הגדר|תגדיר)\s+(?:את\s+)?(.+?)\s+(?:כ-?|ב-?)?(דחוף|דחופה|חשוב|חשובה|בעדיפות גבוהה|רגיל|רגילה)$/))) {
+      const c = findRecs(m[1], r => !r.done && nonShop(r)); if (c.length) { last = snap(); c[0].pri = /דחוף|דחופה/.test(m[2]) ? 'urgent' : /חשוב|גבוהה/.test(m[2]) ? 'high' : ''; saveCrm(); return (c[0].pri === 'urgent' ? '🔴' : c[0].pri === 'high' ? '🟠' : '⚪') + ' עודכנה עדיפות: ' + esc(c[0].title) }
+    }
+    // small talk about time and date
+    if (/^(?:מה\s+)?(?:השעה|הזמן)(?:\s+עכשיו)?$|^כמה\s+השעה$/.test(t)) { const d = new Date(); return '🕒 השעה ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0') }
+    if (/^(?:מה\s+)?התאריך(?:\s+היום)?$|^איזה\s+יום\s+היום$/.test(t)) return '📅 ' + esc(fullDate(today()))
+    if (/^(?:מה\s+(?:אתה|את)\s+יכול(?:ה)?(?:\s+לעשות)?|מה\s+אפשר\s+לעשות|אילו\s+פקודות\s+(?:יש|אתה\s+מכיר)|מה\s+הפקודות|תן\s+דוגמאות|פקודות)$/.test(t)) { if (cmdOnly) return capText(); openHelp(); return '❓ פתחתי את העזרה' }
+    return null
+  }
+  // chat: "משימה לבדוק ספק" / "לקוח חדש דנה" / "משימה: ..." are commands; "משימה קשה מאוד היום" / "לקוחות שלי מתלוננים" are conversation
+  function explicitAdd(raw, t, sp) {
+    if (/^\S+\s*[:：]\s*\S/.test(String(raw).trim())) return true
+    const w = t.split(/\s+/), first = w[0] || '', second = w[1] || ''
+    if (/^(?:לקוחות|משימות|הערות|רעיונות|תזכורות)$/.test(first)) return false
+    return /^(?:חדש|חדשה)$/.test(second) || /^ל[א-ת]{2,}/.test(second)
+  }
+  const chatShopOk = t => /^(?:קניתי|קנינו|לקחתי|לקחנו|סיימתי עם|תמחק|מחק|תסיר|הסר|תוריד|הורד|תעביר|העבר)\s/.test(t) || /^(?:תוסיף|תוסיפי|הוסף|הוסיפי|תרשום|רשום)\s+(?!.*(?:הסבר|מידע|עוד על|על ה|איך|למה|מה\s))(?:\S+\s*){1,5}$/.test(t) || /^(?:מה\s+(?:עוד\s+)?(?:נשאר|חסר|ברשימה|קניתי)|רשימת\s+(?:ה)?קניות|מה\s+(?:עוד\s+)?צריך\s+לקנות|(?:הצג|תראה)\s+(?:לי\s+)?(?:את\s+)?(?:ה)?רשימ)/.test(t)
+
+  function route(raw, defScope, cmdOnly, noAlias) {
     const t = cleanSpeech(raw); let m
     if (!t) return null
+    { const r = learnCmd(t); if (r) return r }
+    if (!noAlias) { const al = aliasLookup(t); if (al) return runAlias(al) }
+    const isQ = !!cmdOnly && (/[?？]\s*$/.test(String(raw)) || QW.test(t))        // chat question → never saved as a record
     { const kr = window.KMSCal && KMSCal.route(t); if (kr) return kr }
-    if (/^(?:עזרה|תעזור לי|מה אפשר|מה אני יכול)/.test(t)) { openHelp(); return '❓ פתחתי את העזרה' }
+    if (/^(?:עזרה|תעזור לי|מה אפשר|מה אני יכול)/.test(t)) { if (cmdOnly) return capText(); openHelp(); return '❓ פתחתי את העזרה' }
     { const r = cleanCmd(t); if (r) return r }
     { const r = spkCmd(t); if (r) return r }
     if (meetWait) { const mw = meetWait; meetWait = null; if (Date.now() - mw.ts < 60000 && whenOnly(t)) return meetCmd(mw.base + ' ' + t) }
     { const r = meetCmd(t); if (r) return r }
     if (/^(?:בטל|תבטל|ביטול|תחזיר|מחק)$/.test(t)) return crmUndo()
     if (/^(?:יציאה|סיום|צא|תצא|די|סגור מצב)$/.test(t)) { const h = scope; scope = null; renderSticky(); return h ? 'יצאתי ממצב תחום.' : 'לא הייתי במצב תחום.' }
+    { const r = appCmd(t, cmdOnly); if (r) return r }
     if ((m = t.match(/^(?:תוסיף|הוסף|צור|תיצור|פתח)\s+תחום(?:\s+חדש)?\s+(.+)$/))) return newDomain(m[1])
     if ((m = t.match(/^(?:סיימתי|בוצע|בוצעה|סמן כבוצע|סגור)\s+(?!עם\s)(?:את\s+)?(?:משימה\s+)?(.+)$/))) return doneRec(m[1])
     { const fw = lastRecId && Date.now() - lastRecTs < 90000 ? whenOnly(t) : null
@@ -3536,10 +3450,16 @@ window.onload = () => {
         return '🕒 עודכן: <b>' + esc(rr.title) + '</b> · ' + esc(dueLabel(rr.due)) + (rr.time ? ' ' + rr.time : '') } }
     if (/^(?:קניתי|קנתי|קנינו|לקחתי|לקחנו|סיימתי עם)\s/.test(t)) return answerFromShop(t)
     if ((m = t.match(/^(?:הצג|תציג|תראה|הראה)(?:\s+לי)?\s+(?:את\s+)?(.+)$/))) { const d = domOf(m[1].split(/\s+/)[0]); if (d) { openDomain(d.id); return '📂 פותח ' + esc(d.name) } }
-    const sp = splitDomain(t)
+    let sp = isQ ? null : splitDomain(t)
+    if (sp && cmdOnly && !noAlias && !explicitAdd(raw, t, sp)) sp = null        // chat: a sentence that merely STARTS with a domain word is conversation
     if (sp) {
-      if (!sp.rest) { scope = sp.d.id; renderSticky(); return sp.d.icon + ' מצב <b>' + esc(sp.d.name) + '</b> – אמור את הפרטים (״יציאה״ לסיום)' }
+      if (!sp.rest) { scope = sp.d.id; scopeTs = Date.now(); renderSticky(); return sp.d.icon + ' מצב <b>' + esc(sp.d.name) + '</b> – אמור את הפרטים (״יציאה״ לסיום)' }
       return addRec(sp.d, sp.rest)
+    }
+    if (cmdOnly) {                                              // chat: only explicit commands – everything else is a normal conversation
+      if (!isQ && scope && Date.now() - scopeTs < 90000 && dom(scope)) return addRec(dom(scope), t)
+      if (chatShopOk(t)) { const r = answerFromShop(t); if (r !== null) return r }
+      lastUnknown = t; return null
     }
     { let sc = scope || defScope; if (sc && dom(sc) && dom(sc).link === 'shop' && WHEN.test(t)) sc = null; if (sc && dom(sc)) return addRec(dom(sc), t) }
     if (WHEN.test(t)) return addRec(dom('tasks') || crm.domains[0], t)       // יש תאריך/שעה בלי תחום → משימה
@@ -3549,10 +3469,11 @@ window.onload = () => {
     askText = t; renderAsk(); return '🤔 לאיזה תחום לשמור? בחר למטה.'
   }
   window.crmRoute = route
+  window.crmChat = raw => { try { return route(raw, null, true) } catch (e) { console.warn('crmChat', e); return null } }
 
   // ---------- home ----------
   const home = $('home-panel')
-  home.innerHTML = '<div class="topbar"><div class="brand"><div><h1>KMS-CRM</h1><small>מרכז הניהול האישי שלך</small></div></div><div class="top-actions"><button type="button" class="ib" data-act="cal" title="לוח שנה" aria-label="לוח שנה">📆</button><button type="button" class="ib" data-act="brief" title="סיכום היום" aria-label="סיכום היום">📅</button><button type="button" class="ib" data-act="help" title="עזרה ופקודות" aria-label="עזרה ופקודות">❓</button><button type="button" class="ib" data-act="backup" title="גיבוי לקובץ" aria-label="גיבוי לקובץ">⇧</button><button type="button" class="ib" data-act="settings" title="הגדרות" aria-label="הגדרות">⚙</button></div></div><div id="home-body"></div>'
+  home.innerHTML = '<div class="topbar"><div class="brand"><div><h1>KMS-CRM</h1><small>מרכז הניהול האישי שלך</small></div></div><div class="top-actions"><button type="button" class="ib" data-act="cal" title="לוח שנה" aria-label="לוח שנה">📆</button><button type="button" class="ib" data-act="brief" title="סיכום היום" aria-label="סיכום היום">☀️</button><button type="button" class="ib" data-act="help" title="עזרה ופקודות" aria-label="עזרה ופקודות">❓</button><button type="button" class="ib" data-act="backup" title="גיבוי לקובץ" aria-label="גיבוי לקובץ">⇧</button><button type="button" class="ib" data-act="settings" title="הגדרות" aria-label="הגדרות">⚙</button></div></div><div id="home-body"></div>'
   function setStatus(h, r) { window.say(h, r) }
   function renderSticky() { const el = $('home-sticky'); if (!el) return; const d = scope && dom(scope); el.hidden = !d; if (d) el.innerHTML = '<span>' + d.icon + ' מצב תחום: <b>' + esc(d.name) + '</b></span><button type="button" class="xb" data-act="scopeoff">✕</button>' }
   function renderAsk() { if (askText) { sheet = { type: 'ask' }; renderSheet() } else if (sheet && sheet.type === 'ask') closeSheet() }
@@ -3629,8 +3550,8 @@ window.onload = () => {
       const chk = [[sr, 'זיהוי דיבור בדפדפן', sr ? 'זמין' : 'לא זמין כאן – הכתב דרך 🎤 שבמקלדת בתיבת הפקודה'], [e.secure, 'חיבור מאובטח', e.secure ? 'תקין' : 'המיקרופון דורש HTTPS'], [ls, 'שמירה מקומית', ls ? 'תקינה' : 'חסומה – הנתונים לא יישמרו'],
         [offl, 'עבודה אופליין', offl ? 'מוכן – האפליקציה נטענת מהמטמון' : 'לא מותקן עדיין – ראה ההערה למטה'], [true, 'נתונים', crm.records.length + ' רשומות · ' + remaining().length + ' פריטי קניות · ' + kb.length + ' ידע']]
       const EX = [['✅ משימות', ['תתקשר מחר למוטי בצהריים בשעה 14:00', 'משימה לשלם חשבון חשמל מחר', 'תוסיף משימה להתקשר לדני ביום שלישי', 'סיימתי לשלם חשבון חשמל']], ['👥 לקוחות', ['לקוח חדש דנה כהן 050-1234567', 'תוסיף ללקוחות משה מעוניין בהצעה']], ['🏢 מחלקה', ['מחלקה פגישת צוות בעוד 3 ימים']],
-        ['🛒 קניות', ['קניות חלב ביצים ולחם', 'קניתי חלב (מוחק מהרשימה)']], ['📝 כללי', ['הערה לבדוק ספק חדש', 'רעיון מדבקות לכבלים']], ['🧹 ניקוי נתונים', ['ניקוי (פותח מסך בחירה)', 'נקה משימות שבוצעו', 'נקה פריטים שנקנו', 'נקה לקוחות', 'נקה את השיחה', 'נקה מטמון', 'נקה local', 'אשר / בטל']], ['🔊 חיווי קולי', ['הפעל חיווי קולי', 'כבה חיווי קולי', 'חיווי קולי לשבת', 'הפעל חיווי קולי לימי הולדת ולמשימות', 'כבה חיווי קולי לקניות', 'תפסיק לדבר', 'חיווי קולי (פותח הגדרות)']], ['🗓️ קביעת פגישה / עדכון מועד', ['קבע פגישה לתאריך 28 לנובמבר בשעה 14:00', 'קבע פגישה עם דנה ל-3 בדצמבר בשעה 10:00', 'לקבוע פגישה בלקוחות מחר ב-9:30', 'דחה את הפגישה ל-1/12 בשעה 16:00', 'קבע פגישה (ואז: 28 לנובמבר בשעה 14:00)']], ['📆 לוח שנה וחגים', ['לוח שנה', 'מתי כניסת שבת', 'מתי נכנסת שבת', 'מתי מדליקים נרות', 'מתי יציאת שבת', 'מתי כניסת החג', 'מה זמני שבת', 'איזו פרשה השבוע', 'מתי השקיעה', 'מה התאריך העברי', 'מתי חל פסח', 'האם אפשר פגישה ביום שבת בשעה 10:00']], ['🎂 ימי הולדת', ['שלח ברכה (למי שחוגג היום)', 'שלח למי שחוגג היום', 'שלח לדנה', 'שלח ברכה לדנה', 'מי חוגג השבוע', 'מי חוגג היום', 'מתי יום ההולדת של דנה', 'הוסף יום הולדת לדנה ב-26 בנובמבר', 'ימי הולדת']], ['🏖️ ימי חופשה מומלצים', ['ימי חופשה מומלצים', 'מתי נוח לצאת לחופשה בפסח', 'מתי נוח לצאת לחופשה בסוכות', 'הצג אפשרות 2 בלוח', 'שמור אפשרות 2']], ['⚙️ ניהול', ['פתח תחום ספקים', 'הצג לקוחות', 'לקוחות (כניסה למצב תחום) · יציאה', 'בטל']]]
-      showSheet(head('❓ עזרה ופקודות') + '<div class="hint" style="text-align:right">לחץ פעם אחת על 🎙️ – ההאזנה נמשכת ואפשר לומר כמה פקודות ברצף (לחץ שוב לעצירה, או שהיא נעצרת אחרי דקה של שקט). המערכת מזהה את התחום לפי המילה הראשונה ומעבירה אליו את השאר. אם לא זוהה תחום – תישאל לאן לשמור. <b>קביעת מועד:</b> ״קבע פגישה לתאריך 28 לנובמבר בשעה 14:00״ מעדכנת את התאריך והשעה במשימה שנשמרה לאחרונה – או במשימה/תחום שתציין בשם (״קבע פגישה בלקוחות …״, ״קבע פגישה עם דנה …״); אם אין התאמה תוצג רשימה לבחירה. <b>ימי הולדת:</b> ״שלח למי שחוגג היום״ או ״שלח לדנה״ פותחים וואטסאפ עם הברכה. <b>ניקוי:</b> כפתור 🧹 או ״נקה …״ – בוחרים מה לנקות (משימות שבוצעו, קניות, שיחה, תחום מסוים, מטמון/רענון גרסה, או LOCAL = הכול) ואז ״אשר״. <b>חיווי קולי:</b> התשובות מוקראות בקול – אפשר לבחור באילו נושאים (🔊 בסרגל העליון, או בפקודה ״כבה חיווי קולי לקניות״). <b>שאלות קוליות:</b> ״מתי כניסת שבת״ ו״ימי חופשה מומלצים״ פותחות חלון עם התשובה. לחיצה על דוגמה מעתיקה אותה לתיבת הפקודה. בכל פתיחה של האפליקציה קופץ סיכום היום (אפשר גם ב-📅 שבראש מסך הבית).</div>' +
+        ['🛒 קניות', ['קניות חלב ביצים ולחם', 'קניתי חלב (מוחק מהרשימה)']], ['📝 כללי', ['הערה לבדוק ספק חדש', 'רעיון מדבקות לכבלים']], ['🗣️ שיחה ולמידה', ['מה יש לי היום', 'כמה משימות פתוחות', 'פתח קניות', 'מצב כהה', 'כשאני אומר בוקר טוב תציג סיכום ואז לוח שנה', 'כשאני אומר תזכיר לי {x} תעשה משימה {x}', 'מה למדת', 'שכח בוקר טוב', 'זה אומר … (אחרי משפט שלא הובן)']], ['🧹 ניקוי נתונים', ['ניקוי (פותח מסך בחירה)', 'נקה משימות שבוצעו', 'נקה פריטים שנקנו', 'נקה לקוחות', 'נקה את השיחה', 'נקה מטמון', 'נקה local', 'אשר / בטל']], ['🔊 חיווי קולי', ['הפעל חיווי קולי', 'כבה חיווי קולי', 'חיווי קולי לשבת', 'הפעל חיווי קולי לימי הולדת ולמשימות', 'כבה חיווי קולי לקניות', 'תפסיק לדבר', 'חיווי קולי (פותח הגדרות)']], ['🗓️ קביעת פגישה / עדכון מועד', ['קבע פגישה לתאריך 28 לנובמבר בשעה 14:00', 'קבע פגישה עם דנה ל-3 בדצמבר בשעה 10:00', 'לקבוע פגישה בלקוחות מחר ב-9:30', 'דחה את הפגישה ל-1/12 בשעה 16:00', 'קבע פגישה (ואז: 28 לנובמבר בשעה 14:00)']], ['📆 לוח שנה וחגים', ['לוח שנה', 'מתי כניסת שבת', 'מתי נכנסת שבת', 'מתי מדליקים נרות', 'מתי יציאת שבת', 'מתי כניסת החג', 'מה זמני שבת', 'איזו פרשה השבוע', 'מתי השקיעה', 'מה התאריך העברי', 'מתי חל פסח', 'האם אפשר פגישה ביום שבת בשעה 10:00']], ['🎂 ימי הולדת', ['שלח ברכה (למי שחוגג היום)', 'שלח למי שחוגג היום', 'שלח לדנה', 'שלח ברכה לדנה', 'מי חוגג השבוע', 'מי חוגג היום', 'מתי יום ההולדת של דנה', 'הוסף יום הולדת לדנה ב-26 בנובמבר', 'ימי הולדת']], ['🏖️ ימי חופשה מומלצים', ['ימי חופשה מומלצים', 'מתי נוח לצאת לחופשה בפסח', 'מתי נוח לצאת לחופשה בסוכות', 'הצג אפשרות 2 בלוח', 'שמור אפשרות 2']], ['⚙️ ניהול', ['פתח תחום ספקים', 'הצג לקוחות', 'לקוחות (כניסה למצב תחום) · יציאה', 'בטל']]]
+      showSheet(head('❓ עזרה ופקודות') + '<div class="hint" style="text-align:right">לחץ פעם אחת על 🎙️ – ההאזנה נמשכת ואפשר לומר כמה פקודות ברצף (לחץ שוב לעצירה, או שהיא נעצרת אחרי דקה של שקט). המערכת מזהה את התחום לפי המילה הראשונה ומעבירה אליו את השאר. אם לא זוהה תחום – תישאל לאן לשמור. <b>קביעת מועד:</b> ״קבע פגישה לתאריך 28 לנובמבר בשעה 14:00״ מעדכנת את התאריך והשעה במשימה שנשמרה לאחרונה – או במשימה/תחום שתציין בשם (״קבע פגישה בלקוחות …״, ״קבע פגישה עם דנה …״); אם אין התאמה תוצג רשימה לבחירה. <b>ימי הולדת:</b> ״שלח למי שחוגג היום״ או ״שלח לדנה״ פותחים וואטסאפ עם הברכה. <b>שיחה:</b> אותן פקודות עובדות גם בצ׳אט – הוא מבצע פקודות ואחרת עונה כרגיל. אפשר ללמד אותו קיצורים: ״כשאני אומר X תעשה Y״ (אפשר כמה פעולות עם ״ואז״ ו-{x} למילה משתנה), ואם לא הבין – ״זה אומר Y״. <b>ניקוי:</b> כפתור 🧹 או ״נקה …״ – בוחרים מה לנקות (משימות שבוצעו, קניות, שיחה, תחום מסוים, מטמון/רענון גרסה, או LOCAL = הכול) ואז ״אשר״. <b>חיווי קולי:</b> התשובות מוקראות בקול – אפשר לבחור באילו נושאים (🔊 בסרגל העליון, או בפקודה ״כבה חיווי קולי לקניות״). <b>שאלות קוליות:</b> ״מתי כניסת שבת״ ו״ימי חופשה מומלצים״ פותחות חלון עם התשובה. לחיצה על דוגמה מעתיקה אותה לתיבת הפקודה. בכל פתיחה של האפליקציה קופץ סיכום היום (אפשר גם ב-📅 שבראש מסך הבית).</div>' +
         EX.map(g => '<div class="hg">' + g[0] + '</div>' + g[1].map(x => '<button type="button" class="ex" data-act="ex" data-v="' + esc(x.replace(/ \(.*\)$/, '')) + '">״' + esc(x) + '״</button>').join('')).join('') +
         '<div class="hg">🩺 בדיקת תקינות</div>' + chk.map(c => '<div class="okr"><span>' + (c[0] ? '✅' : '⚠️') + '</span><div><b>' + c[1] + '</b><small>' + esc(c[2]) + '</small></div></div>').join('') +
         '<div class="hint" style="text-align:right;margin-top:10px">📴 אופליין: האפליקציה עצמה עובדת בלי רשת אחרי שנטענה פעם אחת מאתר (דורש את הקבצים sw.js, manifest.json ו-icon.png לצד הקובץ). זיהוי הדיבור של הדפדפן עשוי להזדקק לרשת – במצב טיסה השתמש ב-🎤 שבמקלדת, שפועל במכשיר.</div><button type="button" class="btn-primary" style="width:100%;margin-top:12px" data-act="runtest">▶ הרץ בדיקה עצמית של הפקודות</button>' +
@@ -3649,6 +3570,22 @@ window.onload = () => {
       route('מחר פגישה עם הסמנכ"ל'); route('בשעה 14:00'); const sp = crm.records[0]; ok(sp && sp.time === '14:00' && sp.due === fmt(new Date(Date.now() + 864e5)) && crm.records.length === crm.records.filter(x => x).length, 'שעה במשפט נפרד', '״מחר פגישה עם הסמנכ״ל״ ואחריו ״בשעה 14:00״ → אותה משימה')
       route('משימה לבדוק ספק'); route('קבע פגישה לתאריך 28 לנובמבר בשעה 14:00'); const mt = crm.records[0]; ok(mt && mt.time === '14:00' && /-11-28$/.test(mt.due) && mt.title === 'לבדוק ספק', 'קבע פגישה', '״קבע פגישה לתאריך 28 לנובמבר בשעה 14:00״ → המשימה האחרונה עודכנה')
       route('קבע פגישה עם גדעון ל-3 בדצמבר בשעה 10:00'); const mn = crm.records[0]; ok(mn && mn.time === '10:00' && /-12-03$/.test(mn.due) && mn.title === 'פגישה עם גדעון', 'פגישה עם שם', '״קבע פגישה עם גדעון ל-3 בדצמבר בשעה 10:00״ → פגישה חדשה')
+      { const el = document.getElementById('temperature'), v0 = el.value
+        const mk = () => [{ id: 'a', q: 'x', a: 'A', score: 0.80 }, { id: 'b', q: 'x', a: 'B', score: 0.78 }, { id: 'c', q: 'x', a: 'C', score: 0.40 }, { id: 'd', q: 'x', a: 'A', score: 0.79 }]
+        el.value = 10; let lowSame = true; for (let i = 0; i < 100; i++) if (applyTemperature(mk())[0].id !== 'a') lowSame = false
+        el.value = 80; const seen = {}; for (let i = 0; i < 400; i++) { const f = applyTemperature(mk())[0].id; seen[f] = (seen[f] || 0) + 1 }
+        el.value = v0
+        ok(lowSame, 'מחוון טמפרטורה – נמוך', 'מתחת ל-30: תמיד התשובה הכי קרובה')
+        ok(seen.a > 0 && seen.b > 0 && !seen.c && !seen.d, 'מחוון טמפרטורה – גבוה', 'בוחר רק בין תשובות קרובות ושונות (לא חלשה, לא כפולה) – ' + JSON.stringify(seen)) }
+      { const a0 = JSON.stringify(aliases); aliases = {}
+        const r1 = route('כשאני אומר בדיקת אלפא תעשה משימה בדיקת קיצור'); route('בדיקת אלפא'); const hasTask = crm.records.some(r => r.title === 'בדיקת קיצור')
+        route('כשאני אומר תזכיר לי {x} תעשה משימה {x}'); route('תזכיר לי לבדוק בטא'); const hasX = crm.records.some(r => r.title === 'לבדוק בטא')
+        const lst = route('מה למדת'), fg = route('שכח בדיקת אלפא')
+        aliases = JSON.parse(a0); saveAliases()
+        ok(/למדתי/.test(r1) && hasTask && hasX, 'למידת קיצורים', '״כשאני אומר X תעשה Y״ ועם מילה משתנה {x}')
+        ok(/בדיקת אלפא/.test(lst) && /שכחתי/.test(fg), 'ניהול קיצורים', '״מה למדת״ ו״שכח X״') }
+      { const c = ['משימה קשה מאוד היום', 'לקוחות שלי מתלוננים על המחיר', 'אני צריך עזרה בהבנה', 'תסביר לי מה זה כבל', 'מה שלומך'].map(x => window.crmChat(x)), d = window.crmChat('מה יש לי היום')
+        ok(c.every(x => x == null) && d != null, 'צ׳אט: פקודה או שיחה', 'משפטי שיחה לא הופכים לרשומות, ״מה יש לי היום״ מתבצע') }
       ok(cleanSpeech('\u200fבבקשה מָתַי כניסת שבת?') === 'מתי כניסת שבת', 'ניקוי טקסט מאייפון', 'סימני כיווניות, ניקוד ומילות נימוס לא מפריעים לזיהוי')
       route('משימה לבדיקת ניקוי'); route('סיימתי בדיקת ניקוי'); const cq = route('נקה משימות שבוצעו'); route('אשר'); ok(/אשר/.test(cq) && !crm.records.some(r => /בדיקת ניקוי/.test(r.title)), 'ניקוי בקול', '״נקה משימות שבוצעו״ + ״אשר״ מנקה')
       { const cl = route('נקה local'); const cn = route('בטל'); ok(/אשר מחיקת הכל/.test(cl) && /ביטלתי/.test(cn), 'ניקוי LOCAL דורש אישור', '״בטל״ מבטל, שום דבר לא נמחק') }
@@ -3820,7 +3757,7 @@ window.onload = () => {
   ui.hideTab.forEach(t => document.body.classList.add('hide-' + t))                       // החלת הבחירות השמורות
   for (let i = STATIONS.length - 1; i >= 0; i--) if (ui.hideTab.includes(STATIONS[i].id)) STATIONS.splice(i, 1)
   { const p2 = $('panel-2')
-    if (p2) { const d = document.createElement('details'); d.className = 'grp'; d.id = 'vis-grp'; d.innerHTML = '<summary>🧩 מה להציג</summary><div class="grp-b" id="vis-body"></div>'; p2.insertBefore(d, p2.children[1] || null); renderVis() } }
+    if (p2) { const d = document.createElement('details'); d.className = 'grp'; d.innerHTML = '<summary>🧩 מה להציג</summary><div class="grp-b" id="vis-body"></div>'; p2.insertBefore(d, p2.children[1] || null); renderVis() } }
   window.__crm = { data: () => crm, dom, visDom, today, fmt, dueLabel, cnt, renderSticky, esc, closeSheet, save: saveCrm, parse: t => { const a = parseTime(t), p = parseDue(a.title); return { time: a.time, due: p.due } },
     addRecord: o => { const before = snap(), id = newId(); crm.records.unshift({ id, domain: o.domain, title: o.title, note: o.note || '', due: o.due || '', time: o.time || '', pri: '', done: false, ts: Date.now() }); last = before; saveCrm(); return id },
     update: (id, p) => { const r = crm.records.find(x => x.id === id); if (!r) return false; last = snap(); Object.assign(r, p); saveCrm(); return true } }
@@ -3905,7 +3842,6 @@ window.onload = () => {
 
 ;(function () {                                                   // ui9-marker: keyboard-dictation auto-submit
   const FIELDS = '#home-cmd-in,#dom-in,#shop-in,#user-input'
-  const $ = id => document.getElementById(id)
   function submit(el) {
     if (!el || !el.value || !el.value.trim()) return
     if (el.id === 'home-cmd-in') { const b = document.querySelector('#cmdpill [data-act=send]'); if (b) b.click() }
@@ -3950,12 +3886,12 @@ window.onload = () => {
   const tb = document.querySelector('#home-panel .topbar')
   if (tb) { const w = document.createElement('div'); w.className = 'wtop'
     w.innerHTML = '<div><div class="wtime" id="wtime">' + clock() + '</div><div class="wdate">' + new Date().toLocaleDateString('he-IL', { weekday: 'long', day: 'numeric', month: 'long' }) + '</div></div>' +
-      '<div class="top-actions"><button type="button" class="ib" data-act="cal" title="לוח שנה" aria-label="לוח שנה">📆</button><button type="button" class="ib" data-act="brief" title="סיכום היום" aria-label="סיכום היום">📅</button><button type="button" class="ib" data-act="help" title="עזרה ופקודות" aria-label="עזרה ופקודות">❓</button><button type="button" class="ib" data-act="settings" title="הגדרות" aria-label="הגדרות">⚙</button></div>'
+      '<div class="top-actions"><button type="button" class="ib" data-act="cal" title="לוח שנה" aria-label="לוח שנה">📆</button><button type="button" class="ib" data-act="brief" title="סיכום היום" aria-label="סיכום היום">☀️</button><button type="button" class="ib" data-act="help" title="עזרה ופקודות" aria-label="עזרה ופקודות">❓</button><button type="button" class="ib" data-act="settings" title="הגדרות" aria-label="הגדרות">⚙</button></div>'
     tb.replaceWith(w) }
   setInterval(() => { const t = $('wtime'); if (t) t.textContent = clock() }, 20000)
   window.renderHome = function () {
     const b = $('home-body'); if (!b) return; C.renderSticky()
-    const crm = C.data(), t = C.today(), tomorrow = C.fmt(new Date(Date.now() + 864e5))
+    const crm = C.data(), t = C.today()
     const open = crm.records.filter(r => !r.done && r.domain !== 'clients' || (!r.done && r.due))
     const due = open.filter(r => r.due && r.due <= t), doneToday = crm.records.filter(r => r.done && r.due === t).length, total = due.length + doneToday
     const pct = total ? doneToday / total : 1
@@ -4063,7 +3999,7 @@ window.onload = () => {
     if (opt.syn) addSyn(opt.syn[0], opt.syn[1])
     if (embedder) embed(item.q).then(v => { item.vec = v.map(x => +x.toFixed(4)); save() })
     save(); renderKB(); updateBadge()
-    if (!opt.quiet) { ctx.lastId = item.id; ctx.topic = item.q; ctx.lastQ = item.q; activeTopic = item.q; toastUndo(mode === 'upd' ? 'התשובה עודכנה' : 'נוסף לבסיס הידע', () => window.undoLearn(u)) }
+    if (!opt.quiet) { ctx.lastId = item.id; ctx.topic = item.q; ctx.lastQ = item.q; toastUndo(mode === 'upd' ? 'התשובה עודכנה' : 'נוסף לבסיס הידע', () => window.undoLearn(u)) }
     return { item, mode, u }
   }
   function learnCard(r) {
@@ -4156,7 +4092,7 @@ window.onload = () => {
     others.forEach(o => cs.push(chip('גם: ' + o.q, 'ask', o.q)))
     if (kind === 'med' || kind === 'low' || kind === 'amb') cs.push(chip('✍️ זו לא התשובה – אלמד', 'teach', original))
     ctx.lastId = best.id; ctx.topic = best.q; ctx.lastQ = best.q; ctx.lastUserQ = original; ctx.opts = others.map(o => ({ id: o.id, q: o.q })); ctx.offer = more ? { type: 'elab', turn: ctx.turn } : null
-    activeTopic = best.q; lastAnswer = { id: best.id, userQ: original }
+    lastAnswer = { id: best.id, userQ: original }
     let out = esc(intro) + body + chips(cs)
     if (!best.approved) out += '<div style="margin-top:6px;font-size:12px"><button type="button" onclick="feedback(\'' + best.id + '\',1,this)">👍</button> <button type="button" onclick="feedback(\'' + best.id + '\',-1,this)">👎</button></div>' +
       '<details style="margin-top:6px;font-size:11px;opacity:.7"><summary style="cursor:pointer">למה התשובה הזו?</summary>מילים תואמות: ' + esc((best.matched || []).join(', ') || '—') + '<br>ציון: ' + best.score.toFixed(2) + ' • משוב: ' + (best.fb || 0) + '<br>שאלה בבסיס: ' + esc(best.q) + '</details>'
@@ -4172,7 +4108,7 @@ window.onload = () => {
   function elaborate(simpler) {
     const it = kb.find(i => i.id === ctx.lastId)
     if (!it) return 'על מה להרחיב? שאל אותי משהו קודם 🙂' + chips([chip('💡 דוגמאות', 'ask', 'דוגמאות')])
-    const full = sentences(it.a), seen = ctx.elab[it.id] || 0; ctx.elab[it.id] = full.length; ctx.offer = null
+    const full = sentences(it.a); ctx.elab[it.id] = full.length; ctx.offer = null
     const body = fmtText(toSecondPerson(it.a))
     if (simpler) return 'בוא ננסה שוב, בצורה מלאה:<br>' + body + chips([chip('✍️ לתקן / להוסיף', 'edit', it.id)])
     if (full.length <= 1) return 'זה כל מה שיש לי על «' + esc(it.q) + '»:<br>' + body + chips([chip('➕ להוסיף פרט', 'edit', it.id)])
@@ -4233,11 +4169,12 @@ window.onload = () => {
       if (own.length && own[0].score >= 0.3) matches = own
     }
     if (embedder) matches = applyVectors(matches, await embed(msg))
+    matches = applyTemperature(matches)
     const top = matches[0], sc = top ? top.score : 0
     if (SMALLTALK.test(original.trim()) && sc < 0.3) return pick(['שלום! 👋 שאל אותי משהו, או למד אותי ידע חדש.', 'היי 🙂 במה אפשר לעזור?'])
     if (top && (sc >= 0.5 || (top.approved && sc >= 0.3))) return card(top, original, matches, 'strong')
     if (top && sc >= 0.3) { const amb = matches[1] && matches[1].score >= sc * 0.92 && matches[1].a !== top.a; return card(top, original, matches, amb ? 'amb' : 'med') }
-    if (mayLearn) { const hit = sentenceSearch(original); if (hit) { const it = kb.find(i => i.id === hit.id); if (it) { ctx.lastId = it.id; ctx.topic = it.q; ctx.lastUserQ = original; ctx.offer = null; activeTopic = it.q; lastAnswer = { id: it.id, userQ: original }; return esc('מצאתי את זה בתוך מה שלימדת אותי: ') + fmtText(toSecondPerson(hit.s)) + chips([chip('📖 תפרט', 'elab')]) } } }
+    if (mayLearn) { const hit = sentenceSearch(original); if (hit) { const it = kb.find(i => i.id === hit.id); if (it) { ctx.lastId = it.id; ctx.topic = it.q; ctx.lastUserQ = original; ctx.offer = null; lastAnswer = { id: it.id, userQ: original }; return esc('מצאתי את זה בתוך מה שלימדת אותי: ') + fmtText(toSecondPerson(hit.s)) + chips([chip('📖 תפרט', 'elab')]) } } }
     if (top && sc >= 0.22 && (top.matched || []).length) return card(top, original, matches, 'low')
     return none(original, matches)
   }
@@ -4272,6 +4209,13 @@ window.onload = () => {
   save()
 })()
 
+;(function () {                                   // chat ⇄ commands: a chat message first tries the tool's commands, otherwise the knowledge engine answers
+  const gr = window.generateResponse
+  window.generateResponse = async function (msg) {
+    const r = window.crmChat ? window.crmChat(msg) : null
+    return r != null ? r : gr.apply(this, arguments)
+  }
+})()
 </script>
 <script id="kms-cal">
 const HebCal = (function(){
@@ -4326,7 +4270,7 @@ const PARSHA_DIA = {"4-385": "52,,,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,1
   function monthName(m, y){ if(m === 12) return isLeap(y) ? 'אדר א׳' : 'אדר'; if(m === 13) return 'אדר ב׳'; return MONTHS[m]; }
   function gematria(n){
     if(n <= 0) return '';
-    const H = ['', 'ק', 'ר', 'ש', 'ת', 'תק', 'תר', 'תש', 'תת', 'תתק'], T = ['', 'י', 'כ', 'ל', 'מ', 'נ', 'ס', 'ע', 'פ', 'צ'], O = ['', 'א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט'];
+    const T = ['', 'י', 'כ', 'ל', 'מ', 'נ', 'ס', 'ע', 'פ', 'צ'], O = ['', 'א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט'];
     let s = '';
     while(n >= 1000){ s += O[Math.floor(n / 1000) % 10]; n %= 1000; }
     while(n >= 900){ s += 'תתק'; n -= 900; }
@@ -4595,7 +4539,7 @@ const PARSHA_DIA = {"4-385": "52,,,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,1
       return null
     }
     if (eve) {
-      const limit = toMin(eve.entry) - buf, af = afterExit(eve), shab = eve.shabOnly
+      const limit = toMin(eve.entry) - buf, af = afterExit(eve)
       if (hasT && m > limit) {
         const lt = fromMin(Math.floor(limit / 5) * 5)
         const alts = [{ label: '◀ לפני הכניסה: ' + dlabel(a) + ' בשעה ' + lt, date: dateISO, time: lt, primary: true },
@@ -4675,7 +4619,7 @@ const PARSHA_DIA = {"4-385": "52,,,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,1
     return { kind, hy, name: 'פסח', erev: A(1, 14), first: A(1, 15), last: il ? A(1, 21) : A(1, 22), chmFrom: il ? A(1, 16) : A(1, 17), chmTo: A(1, 20) }
   }
   function festivals(fromAbs) {
-    const g = HebCal.absToGreg(fromAbs), hy0 = HebCal.absToHeb(fromAbs).y, out = []
+    const hy0 = HebCal.absToHeb(fromAbs).y, out = []
     for (let hy = hy0 - 1; hy <= hy0 + 3; hy++) { out.push(fest('sukkot', hy)); out.push(fest('pesach', hy)) }
     return out.filter(f => f.last >= fromAbs).sort((x, y) => x.first - y.first).slice(0, 4)
   }
@@ -5130,7 +5074,7 @@ const PARSHA_DIA = {"4-385": "52,,,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,1
     return null
   }
 
-  window.KMSCal = { open, check, checkRecord, route, strip, _t: { info, blockOf, findVacations, festivals, nextBd, waUrl, bdMsg, cfg, offDay, absOfISO, isoOfAbs } }
+  window.KMSCal = { open, check, checkRecord, route, strip }
 })()
 
 </script>
